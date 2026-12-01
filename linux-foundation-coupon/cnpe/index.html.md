@@ -2,7 +2,7 @@
 
 # CNPE Discount Code: 30% Off with RUSHABH30
 
-Updated November 2026 · Certified Cloud Native Platform Engineer
+Updated December 2026 · Certified Cloud Native Platform Engineer
 
 RUSHABH30
 

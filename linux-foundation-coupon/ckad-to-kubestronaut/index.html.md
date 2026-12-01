@@ -2,7 +2,7 @@
 
 # CKAD to Kubestronaut Discount Code: 30% Off with RUSHABH30
 
-Updated November 2026 · CKAD to Kubestronaut upgrade bundle (KCNA + KCSA + CKA + CKS)
+Updated December 2026 · CKAD to Kubestronaut upgrade bundle (KCNA + KCSA + CKA + CKS)
 
 RUSHABH30
 

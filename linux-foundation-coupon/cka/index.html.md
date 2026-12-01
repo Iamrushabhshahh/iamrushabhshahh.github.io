@@ -2,7 +2,7 @@
 
 # CKA Discount Code: 30% Off with RUSHABH30
 
-Updated November 2026 · Certified Kubernetes Administrator
+Updated December 2026 · Certified Kubernetes Administrator
 
 RUSHABH30
 

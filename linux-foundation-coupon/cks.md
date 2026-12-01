@@ -2,7 +2,7 @@
 
 # CKS Discount Code: 30% Off with RUSHABH30
 
-Updated November 2026 · Certified Kubernetes Security Specialist
+Updated December 2026 · Certified Kubernetes Security Specialist
 
 RUSHABH30
 
