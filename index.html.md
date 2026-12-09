@@ -109,13 +109,6 @@ On stage
 
 ## Upcoming talks.
 
-8 Dec 2026 · Open Source Summit Japan 2026
-### Closing the Ma (間): Filling the Gaps in Kubernetes Visibility with Headlamp
-
-Headlamp plugins that put Flux reconciliation state and OpenCost spend in the same view as the workloads they describe.
-
-(https://rushabhshah.dev/speaking/#oss-japan-2026)
-
 10 Dec 2026 · SONiC Workshop at ONE Summit Japan 2026
 ### Your Switch Config Deserves a Pull Request: Testing SONiC Changes with containerlab
 
@@ -129,6 +122,13 @@ Running on 10 and 11 December.
 Running on 10 and 11 December.
 
 (https://rushabhshah.dev/speaking/#one-summit-japan-2026-switch-containers)
+
+11 Dec 2026 · Open Compliance Summit 2026
+### A Tag Is a Lie
+
+Approving a container image by tag approves something that can change after you approved it.
+
+(https://rushabhshah.dev/speaking/#open-compliance-summit-2026)
 
 **Cities this year** 🇮🇳 🇩🇪 🇺🇸 🇯🇵 Ahmedabad · Vadodara · Munich · Salt Lake City · Tokyo [Every talk and the speaker kit](https://rushabhshah.dev/speaking/)
 
