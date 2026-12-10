@@ -1,0 +1,44 @@
+# Deploys cron-dispatch/, the standalone Worker that fires publish-blog.yml
+# on a Cloudflare Cron Trigger. See cron-dispatch/worker.js for why this
+# exists instead of relying on publish-blog.yml's own `schedule:` trigger.
+name: Deploy cron-dispatch worker
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - cron-dispatch/**
+      - .github/workflows/deploy-cron-dispatch.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Deploy worker
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ad704871f6c3014e56e61e62ce6e342f
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "::warning::CLOUDFLARE_API_TOKEN is not set, so the cron-dispatch worker was not deployed."
+            exit 0
+          fi
+          npx -y wrangler@4.151.0 deploy --config cron-dispatch/wrangler.jsonc
+
+      # The PAT lives only as a secret on this Worker, set by piping it
+      # through wrangler rather than passing it as a Worker var, so it never
+      # appears in a `wrangler deploy` log or in the Worker's bindings list.
+      - name: Set GITHUB_TOKEN secret on the worker
+        if: ${{ secrets.CLOUDFLARE_API_TOKEN != '' && secrets.GH_DISPATCH_TOKEN != '' }}
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ad704871f6c3014e56e61e62ce6e342f
+          GH_DISPATCH_TOKEN: ${{ secrets.GH_DISPATCH_TOKEN }}
+        run: |
+          echo "$GH_DISPATCH_TOKEN" | npx -y wrangler@4.151.0 secret put GITHUB_TOKEN --config cron-dispatch/wrangler.jsonc

@@ -1,9 +1,8 @@
 # Builds the markdown blog, commits the generated HTML back to main and
 # deploys the site to Cloudflare Workers (wrangler.jsonc), which serves
-# rushabhshah.dev. The daily cron is what makes scheduled
-# publishing work: posts with a future frontmatter `date` are skipped at
-# build time and picked up by the first run after that moment (up to 24h
-# later).
+# rushabhshah.dev. Scheduled publishing (a future frontmatter `date` getting
+# picked up) relies on this running at least once a day: posts are skipped
+# at build time until that moment, then picked up by the first run after it.
 name: Publish blog
 
 on:
@@ -11,12 +10,12 @@ on:
   # change anywhere (a photo, _headers) has to go through this workflow.
   push:
     branches: [main]
+  # Best-effort and not the real clock any more: GitHub has delayed this by
+  # up to a day and dropped it on some days outright. cron-dispatch/ is what
+  # actually fires the daily run on time now, via workflow_dispatch below;
+  # this stays only as a backup in case that worker or its token breaks.
   schedule:
     - cron: "40 18 * * *" # daily at 00:10 IST (18:40 UTC previous day)
-    # One-off for the October flash sale, so the banner comes down soon after
-    # the 23:59 UTC close on the 29th instead of waiting most of a day for the
-    # daily run. Safe to delete after October 30.
-    - cron: "5 0 30 10 *"
   workflow_dispatch:
 
 permissions:

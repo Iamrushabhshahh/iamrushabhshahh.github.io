@@ -33,4 +33,12 @@ exclude = [
   # Alive in a browser, but their WAF rejects lychee's TLS fingerprint no
   # matter the UA. Linked from the KCD Gujarat guide.
   '^https?://(www\.)?(urbanchowk|kovallamrestaurant|jassideparathe)\.com',
+
+  # Same story as x.com above: 403 to GitHub Actions datacenter IPs, 200 from
+  # anywhere else. Confirmed reachable from a residential connection on the
+  # same day the sweep reported them as errors (issue #34).
+  '^https?://(www\.)?substack\.com',
+  '^https?://(www\.)?reddit\.com',
+  '^https?://maps\.app\.goo\.gl',
+  '^https?://[a-z0-9-]+\.sched\.com',
 ]
