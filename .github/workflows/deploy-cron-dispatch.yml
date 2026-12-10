@@ -1,6 +1,6 @@
-# Deploys cron-dispatch/, the standalone Worker that fires publish-blog.yml
-# on a Cloudflare Cron Trigger. See cron-dispatch/worker.js for why this
-# exists instead of relying on publish-blog.yml's own `schedule:` trigger.
+# Deploys cron-dispatch/, the standalone Worker that fires scheduled
+# workflows on a Cloudflare Cron Trigger. See cron-dispatch/worker.js for why
+# this exists and which workflows it covers.
 name: Deploy cron-dispatch worker
 
 on:
@@ -34,11 +34,17 @@ jobs:
       # The PAT lives only as a secret on this Worker, set by piping it
       # through wrangler rather than passing it as a Worker var, so it never
       # appears in a `wrangler deploy` log or in the Worker's bindings list.
+      # `secrets` isn't a valid context in a step `if:` (GitHub rejects the
+      # workflow outright with "Unrecognized named-value: 'secrets'"), so the
+      # not-set check has to happen inside the shell script instead.
       - name: Set GITHUB_TOKEN secret on the worker
-        if: ${{ secrets.CLOUDFLARE_API_TOKEN != '' && secrets.GH_DISPATCH_TOKEN != '' }}
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ad704871f6c3014e56e61e62ce6e342f
           GH_DISPATCH_TOKEN: ${{ secrets.GH_DISPATCH_TOKEN }}
         run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$GH_DISPATCH_TOKEN" ]; then
+            echo "::warning::CLOUDFLARE_API_TOKEN or GH_DISPATCH_TOKEN is not set, so the worker's GITHUB_TOKEN secret was not updated."
+            exit 0
+          fi
           echo "$GH_DISPATCH_TOKEN" | npx -y wrangler@4.151.0 secret put GITHUB_TOKEN --config cron-dispatch/wrangler.jsonc

@@ -1,18 +1,17 @@
 // Tiny standalone Worker, separate from the site's assets-only Worker in
-// wrangler.jsonc. Its only job is firing publish-blog.yml on a Cloudflare
-// Cron Trigger, because GitHub's own schedule on that workflow is
-// best-effort and unreliable. Deployed by
+// wrangler.jsonc. It fires workflow_dispatch, on a Cloudflare Cron Trigger,
+// for every job listed in worker.js's JOBS map (right now: publish-blog.yml
+// here, and Iamrushabhshahh/Iamrushabhshahh's sync-talks.yml), because each
+// repo's own GitHub `schedule:` is best-effort and unreliable. Deployed by
 // .github/workflows/deploy-cron-dispatch.yml, which also sets the
-// GITHUB_TOKEN secret from the GH_DISPATCH_TOKEN repo secret.
+// GITHUB_TOKEN secret from the GH_DISPATCH_TOKEN repo secret. That token
+// needs Actions: Read and write on every repo named in worker.js's JOBS.
 {
   "$schema": "../node_modules/wrangler/config-schema.json",
   "name": "rushabhshah-dev-cron-dispatch",
   "main": "worker.js",
   "compatibility_date": "2026-12-10",
   "triggers": {
-    "crons": ["40 18 * * *"]
-  },
-  "vars": {
-    "GITHUB_REPO": "iamrushabhshahh/iamrushabhshahh.github.io"
+    "crons": ["40 18 * * *", "55 18 * * *"]
   }
 }
