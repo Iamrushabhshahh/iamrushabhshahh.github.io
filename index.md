@@ -109,12 +109,12 @@ On stage
 
 ## Upcoming talks.
 
-10 Dec 2026 · SONiC Workshop at ONE Summit Japan 2026
-### Your Switch Config Deserves a Pull Request: Testing SONiC Changes with containerlab
+11 Dec 2026 · Open Compliance Summit 2026
+### A Tag Is a Lie
 
-Running on 10 and 11 December.
+Approving a container image by tag approves something that can change after you approved it.
 
-(https://rushabhshah.dev/speaking/#one-summit-japan-2026-containerlab)
+(https://rushabhshah.dev/speaking/#open-compliance-summit-2026)
 
 10 Dec 2026 · SONiC Workshop at ONE Summit Japan 2026
 ### A Switch Is Just Containers: Debugging SONiC with the Tools You Already Know
@@ -123,12 +123,12 @@ Running on 10 and 11 December.
 
 (https://rushabhshah.dev/speaking/#one-summit-japan-2026-switch-containers)
 
-11 Dec 2026 · Open Compliance Summit 2026
-### A Tag Is a Lie
+10 Dec 2026 · SONiC Workshop at ONE Summit Japan 2026
+### Your Switch Config Deserves a Pull Request: Testing SONiC Changes with containerlab
 
-Approving a container image by tag approves something that can change after you approved it.
+Running on 10 and 11 December.
 
-(https://rushabhshah.dev/speaking/#open-compliance-summit-2026)
+(https://rushabhshah.dev/speaking/#one-summit-japan-2026-containerlab)
 
 **Cities this year** 🇮🇳 🇩🇪 🇺🇸 🇯🇵 Ahmedabad · Vadodara · Munich · Salt Lake City · Tokyo [Every talk and the speaker kit](https://rushabhshah.dev/speaking/)
 
