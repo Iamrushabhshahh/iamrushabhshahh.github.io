@@ -1,0 +1,3549 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EventAtlas//Public CFP Export//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:edition-1-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261011
+SUMMARY:CFP closes: KubeCon + CloudNativeCon Europe 2027
+DESCRIPTION:CFP: https://sessionize.com/kubecon-cloudnativecon-europe-2027/\nWebsite: https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/\nStatus: closed (verified 2026-12-17)
+URL:https://sessionize.com/kubecon-cloudnativecon-europe-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-2-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261116
+SUMMARY:CFP closes: FOSDEM 2027
+DESCRIPTION:CFP: https://fosdem.org/2027/news/call-for-main-track/\nWebsite: https://fosdem.org/\nStatus: closed (verified 2026-12-17)
+URL:https://fosdem.org/2027/news/call-for-main-track/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-4-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261101
+SUMMARY:CFP closes: DevFest London 2027
+DESCRIPTION:CFP: https://app.advocu.com/public/gde/events/6ab6431fd57d8d687a5e9d16?cfpid=6ab64a2ad57d8d687a5e9d26\nWebsite: https://sessionize.com/devfest-london-2026/\nStatus: not_open (unverified)
+URL:https://app.advocu.com/public/gde/events/6ab6431fd57d8d687a5e9d16?cfpid=6ab64a2ad57d8d687a5e9d26
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261219
+SUMMARY:CFP closes: PyCon US 2027
+DESCRIPTION:CFP: https://pretalx.com/pycon-us-2027/cfp\nWebsite: https://us.pycon.org/\nStatus: closed (unverified)
+URL:https://pretalx.com/pycon-us-2027/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5853-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261130
+SUMMARY:CFP closes: .NET Conf 2026
+DESCRIPTION:CFP: https://sessionize.com/dnc26/\nWebsite: https://dotnetconf.net\nStatus: closed (unverified)
+URL:https://sessionize.com/dnc26/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5854-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261205
+SUMMARY:CFP closes: Alexandria DevFest 2026
+DESCRIPTION:CFP: https://app.advocu.com/events/6aa7b71cd69910521dd03d4a\nWebsite: https://gdg.community.dev/events/details/google-gdg-alexandria-presents-alexandria-devfest-2026/\nStatus: closed (unverified)
+URL:https://app.advocu.com/events/6aa7b71cd69910521dd03d4a
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5855-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261122
+SUMMARY:CFP closes: AWS Community Day Lahore 2026
+DESCRIPTION:CFP: https://sessionize.com/aws-community-day-lahore-2026\nWebsite: https://awscommunity.pk/lahore\nStatus: closed (unverified)
+URL:https://sessionize.com/aws-community-day-lahore-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5859-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261001
+SUMMARY:CFP closes: GDG Addis DevFest'26 2026
+DESCRIPTION:CFP: https://app.advocu.com/events/6a7b4cfd7d5bd32035edfac0\nWebsite: https://gdg.community.dev/events/details/google-gdg-addis-presents-gdg-addis-devfest-26/\nStatus: closed (unverified)
+URL:https://app.advocu.com/events/6a7b4cfd7d5bd32035edfac0
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5860-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261020
+SUMMARY:CFP closes: GDG Aqaba 2026
+DESCRIPTION:CFP: https://app.advocu.com/events/6ac81f21f1c4c2b07c738d40\nWebsite: https://gdg.community.dev/events/details/google-gdg-aqaba-presents-gdg-aqaba-devfest-2026/\nStatus: closed (unverified)
+URL:https://app.advocu.com/events/6ac81f21f1c4c2b07c738d40
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5861-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261230
+SUMMARY:CFP closes: DevFest 2026: Physical AI 2026
+DESCRIPTION:CFP: https://app.advocu.com/events/69f8c1fdb1612f04884dd4d5\nWebsite: https://gdg.community.dev/events/details/google-gdg-rehovot-presents-devfest-2026-physical-ai/\nStatus: open (unverified)
+URL:https://app.advocu.com/events/69f8c1fdb1612f04884dd4d5
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5862-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261231
+SUMMARY:CFP closes: ACM-IEEE WIE Twin Cities | Enterprise Systems & Platforms in the AI Era 2026
+DESCRIPTION:CFP: https://sessionize.com/acm-ieee-wie-twin-cities/\nWebsite: https://twincities-techhub.lovable.app/about\nStatus: open (unverified)
+URL:https://sessionize.com/acm-ieee-wie-twin-cities/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5864-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261215
+SUMMARY:CFP closes: Eventos Albacete 2026
+DESCRIPTION:CFP: https://sessionize.com/eventos-albacete-2026/\nWebsite: https://sessionize.com/eventos-albacete-2026/\nStatus: closed (unverified)
+URL:https://sessionize.com/eventos-albacete-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5866-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261101
+SUMMARY:CFP closes: AI Conf Asia 2027
+DESCRIPTION:CFP: https://aiconf.asia/2027/#cfs\nWebsite: https://aiconf.asia\nStatus: closed (unverified)
+URL:https://aiconf.asia/2027/#cfs
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5867-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261231
+SUMMARY:CFP closes: M365 Con 2027
+DESCRIPTION:CFP: https://m365con.net/talks/submit-suggestion\nWebsite: https://m365con.net\nStatus: open (unverified)
+URL:https://m365con.net/talks/submit-suggestion
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5869-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261015
+SUMMARY:CFP closes: SnowCamp 2027
+DESCRIPTION:CFP: https://conference-hall.io/snowcamp-2027\nWebsite: https://snowcamp.io/\nStatus: closed (unverified)
+URL:https://conference-hall.io/snowcamp-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5870-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261119
+SUMMARY:CFP closes: Upstream 2027
+DESCRIPTION:CFP: https://upstream.snowxa.com/submissions\nWebsite: https://upstream.snowxa.com\nStatus: closed (unverified)
+URL:https://upstream.snowxa.com/submissions
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5871-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261019
+SUMMARY:CFP closes: MangaloreFOSS 2.0 2027
+DESCRIPTION:CFP: https://fossunited.org/dashboard/cfp/all/mangalore/mangalorefoss\nWebsite: https://fossunited.org/c/mangalore/mangalorefoss\nStatus: closed (unverified)
+URL:https://fossunited.org/dashboard/cfp/all/mangalore/mangalorefoss
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5872-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270109
+SUMMARY:CFP closes: TechMang27 Professional Edition 2027
+DESCRIPTION:CFP: https://sessionize.com/techmang27-professional-edition/\nWebsite: https://hackersmang.org\nStatus: open (unverified)
+URL:https://sessionize.com/techmang27-professional-edition/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5873-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261120
+SUMMARY:CFP closes: SUGCON Global Online 2027
+DESCRIPTION:CFP: https://sessionize.com/sugcon-global-virtual-2027/\nWebsite: https://virtual.sugcon.events\nStatus: closed (unverified)
+URL:https://sessionize.com/sugcon-global-virtual-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5874-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261004
+SUMMARY:CFP closes: Data Community Day Austria 2027
+DESCRIPTION:CFP: https://sessionize.com/data-community-day-austria-2027/\nWebsite: https://datacommunity.at\nStatus: closed (unverified)
+URL:https://sessionize.com/data-community-day-austria-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5875-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20260820
+SUMMARY:CFP closes: Governance & Security Summit 19.-20. Januar 2027
+DESCRIPTION:CFP: https://sessionize.com/governance-security-summit-19-20-j\nWebsite: https://events.m365-summits.de/GovernanceSecuritySummit1920Januar2027\nStatus: closed (unverified)
+URL:https://sessionize.com/governance-security-summit-19-20-j
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5876-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261220
+SUMMARY:CFP closes: Univention Summit 2027
+DESCRIPTION:CFP: https://pretalx.com/univention-summit-2027/cfp\nWebsite: https://www.univention-summit.com/\nStatus: closed (unverified)
+URL:https://pretalx.com/univention-summit-2027/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5877-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261224
+SUMMARY:CFP closes: Conf42 DevOps 2027
+DESCRIPTION:CFP: https://cfp.ninja/e/conf42-devops-2027\nWebsite: https://www.conf42.com/devops2025\nStatus: open (unverified)
+URL:https://cfp.ninja/e/conf42-devops-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5879-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20260915
+SUMMARY:CFP closes: Bitbash 2027
+DESCRIPTION:CFP: https://sessionize.com/bitbash-2027\nWebsite: https://www.bitbash.nl\nStatus: closed (unverified)
+URL:https://sessionize.com/bitbash-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5882-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261112
+SUMMARY:CFP closes: .NET Saturday 2027 Pordenone 2027
+DESCRIPTION:CFP: https://sessionize.com/dotnetsat2027pn/\nWebsite: https://dotnetsat2027pn.1nn0va.it/\nStatus: closed (unverified)
+URL:https://sessionize.com/dotnetsat2027pn/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5883-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261130
+SUMMARY:CFP closes: AlohAI 2027
+DESCRIPTION:CFP: https://sessionize.com/alohai-2026/\nWebsite: https://alohaiconf.com/\nStatus: closed (unverified)
+URL:https://sessionize.com/alohai-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5884-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261209
+SUMMARY:CFP closes: Devopsdays Vitoria 2027
+DESCRIPTION:CFP: https://talks.devopsdays.org/devopsdays-vitoria-2027/\nWebsite: https://devopsdays.org/events/2027-vitoria\nStatus: closed (unverified)
+URL:https://talks.devopsdays.org/devopsdays-vitoria-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5885-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261021
+SUMMARY:CFP closes: PHPBenelux 2027
+DESCRIPTION:CFP: https://sessionize.com/phpbenelux-2027\nWebsite: https://conference.phpbenelux.eu\nStatus: closed (unverified)
+URL:https://sessionize.com/phpbenelux-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5887-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20260930
+SUMMARY:CFP closes: FUN OCaml 2027
+DESCRIPTION:CFP: https://cfp.fun-ocaml.com/fun-ocaml-2027-bengaluru/cfp\nWebsite: https://fun-ocaml.com\nStatus: closed (unverified)
+URL:https://cfp.fun-ocaml.com/fun-ocaml-2027-bengaluru/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5888-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20260830
+SUMMARY:CFP closes: NDC London 2027
+DESCRIPTION:CFP: https://sessionize.com/ndc-london-2027/\nWebsite: https://ndclondon.com/\nStatus: closed (unverified)
+URL:https://sessionize.com/ndc-london-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5889-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261124
+SUMMARY:CFP closes: eBPF Security Summit Online 2027
+DESCRIPTION:CFP: https://sessionize.com/ebpf-security-summit-2027/\nWebsite: https://ebpf.io/summit-2027/\nStatus: closed (unverified)
+URL:https://sessionize.com/ebpf-security-summit-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5891-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270105
+SUMMARY:CFP closes: CISC 2027
+DESCRIPTION:CFP: https://cisc2027.vercel.app/#cfp\nWebsite: https://cisc2027.vercel.app/\nStatus: open (unverified)
+URL:https://cisc2027.vercel.app/#cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5892-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261207
+SUMMARY:CFP closes: Code & Compliance 2027
+DESCRIPTION:CFP: https://sessionize.com/codeandcompliance_jan2027/\nWebsite: https://codeandcompliance.orcwg.org\nStatus: closed (unverified)
+URL:https://sessionize.com/codeandcompliance_jan2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5893-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261115
+SUMMARY:CFP closes: Drupal 4 Gov 2027
+DESCRIPTION:CFP: https://pretalx.com/drupal-4-gov-2027-2026/cfp\nWebsite: http://drupal4gov.eu/\nStatus: closed (unverified)
+URL:https://pretalx.com/drupal-4-gov-2027-2026/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5894-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261201
+SUMMARY:CFP closes: FOSDEM PGDay 2027
+DESCRIPTION:CFP: https://2027.fosdempgday.org/callforpapers/\nWebsite: https://2026.fosdempgday.org/\nStatus: closed (unverified)
+URL:https://2027.fosdempgday.org/callforpapers/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5895-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261130
+SUMMARY:CFP closes: MySQL Belgian Days 2027
+DESCRIPTION:CFP: https://sessionize.com/mysql-belgian-days-2027/\nWebsite: https://sessionize.com/mysql-belgian-days-2027/\nStatus: closed (unverified)
+URL:https://sessionize.com/mysql-belgian-days-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5896-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261130
+SUMMARY:CFP closes: FOSSapalooza 2027
+DESCRIPTION:CFP: https://pretalx.com/fossapalooza-2027/cfp\nWebsite: https://fossapalooza.eu/\nStatus: closed (unverified)
+URL:https://pretalx.com/fossapalooza-2027/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5897-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261114
+SUMMARY:CFP closes: Data Saturday 2027
+DESCRIPTION:CFP: https://sessionize.com/datasatdk-2027/\nWebsite: https://datasaturdays.com/Event/20260221-datasaturday0082\nStatus: closed (unverified)
+URL:https://sessionize.com/datasatdk-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5898-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270123
+SUMMARY:CFP closes: DevFest Birmingham 2027
+DESCRIPTION:CFP: https://app.advocu.com/events/6adb23252cc193a61d3372f3\nWebsite: https://gdg.community.dev/events/details/google-gdg-birmingham-presents-devfest-birmingham-2025/\nStatus: open (unverified)
+URL:https://app.advocu.com/events/6adb23252cc193a61d3372f3
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5899-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261201
+SUMMARY:CFP closes: F.E.X Edition 1 2027
+DESCRIPTION:CFP: https://pretalx.com/aquesa-fex/cfp\nWebsite: https://fex.aquesa-solutions.com/\nStatus: closed (unverified)
+URL:https://pretalx.com/aquesa-fex/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5900-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270118
+SUMMARY:CFP closes: 3rd International Conference on Artificial Intelligence and Data Science 2027
+DESCRIPTION:CFP: https://datascience.averconferences.com/abstract.php\nWebsite: https://datascience.averconferences.com\nStatus: open (unverified)
+URL:https://datascience.averconferences.com/abstract.php
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5901-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261020
+SUMMARY:CFP closes: CfgMgmtCamp 2027 Ghent 2027
+DESCRIPTION:CFP: https://cfp.cfgmgmtcamp.org/ghent2027/cfp\nWebsite: https://cfgmgmtcamp.org/ghent2027/\nStatus: closed (unverified)
+URL:https://cfp.cfgmgmtcamp.org/ghent2027/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5902-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261220
+SUMMARY:CFP closes: OpenEmbedded Workshop 2027
+DESCRIPTION:CFP: https://pretalx.com/openembedded-workshop-2027/cfp\nWebsite: https://pretalx.com/openembedded-workshop-2026-2025/\nStatus: closed (unverified)
+URL:https://pretalx.com/openembedded-workshop-2027/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5903-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261016
+SUMMARY:CFP closes: ARCtic Conference 2027
+DESCRIPTION:CFP: https://cfp.arcticonference.com\nWebsite: https://arcticonference.com/\nStatus: closed (unverified)
+URL:https://cfp.arcticonference.com
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5904-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261019
+SUMMARY:CFP closes: Epitech Summit 2027 - Bordeaux 2027
+DESCRIPTION:CFP: https://conference-hall.io/epitech-summit-2027\nWebsite: https://conference-hall.io/epitech-summit-2027\nStatus: closed (unverified)
+URL:https://conference-hall.io/epitech-summit-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5905-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261019
+SUMMARY:CFP closes: Epitech Summit 2027 - Lille 2027
+DESCRIPTION:CFP: https://conference-hall.io/epitech-summit-2027\nWebsite: https://conference-hall.io/epitech-summit-2027\nStatus: closed (unverified)
+URL:https://conference-hall.io/epitech-summit-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5906-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261019
+SUMMARY:CFP closes: Epitech Summit 2027 - Lyon 2027
+DESCRIPTION:CFP: https://conference-hall.io/epitech-summit-2027\nWebsite: https://conference-hall.io/epitech-summit-2027\nStatus: closed (unverified)
+URL:https://conference-hall.io/epitech-summit-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5907-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261019
+SUMMARY:CFP closes: Epitech Summit 2027 - Marseille 2027
+DESCRIPTION:CFP: https://conference-hall.io/epitech-summit-2027\nWebsite: https://conference-hall.io/epitech-summit-2027\nStatus: closed (unverified)
+URL:https://conference-hall.io/epitech-summit-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5908-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261019
+SUMMARY:CFP closes: Epitech Summit 2027 - Montpellier 2027
+DESCRIPTION:CFP: https://conference-hall.io/epitech-summit-2027\nWebsite: https://conference-hall.io/epitech-summit-2027\nStatus: closed (unverified)
+URL:https://conference-hall.io/epitech-summit-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5909-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261019
+SUMMARY:CFP closes: Epitech Summit 2027 - Moulins 2027
+DESCRIPTION:CFP: https://conference-hall.io/epitech-summit-2027\nWebsite: https://conference-hall.io/epitech-summit-2027\nStatus: closed (unverified)
+URL:https://conference-hall.io/epitech-summit-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5910-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261019
+SUMMARY:CFP closes: Epitech Summit 2027 - Mulhouse 2027
+DESCRIPTION:CFP: https://conference-hall.io/epitech-summit-2027\nWebsite: https://conference-hall.io/epitech-summit-2027\nStatus: closed (unverified)
+URL:https://conference-hall.io/epitech-summit-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5911-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261019
+SUMMARY:CFP closes: Epitech Summit 2027 - Nancy 2027
+DESCRIPTION:CFP: https://conference-hall.io/epitech-summit-2027\nWebsite: https://conference-hall.io/epitech-summit-2027\nStatus: closed (unverified)
+URL:https://conference-hall.io/epitech-summit-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5912-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261019
+SUMMARY:CFP closes: Epitech Summit 2027 - Nantes 2027
+DESCRIPTION:CFP: https://conference-hall.io/epitech-summit-2027\nWebsite: https://conference-hall.io/epitech-summit-2027\nStatus: closed (unverified)
+URL:https://conference-hall.io/epitech-summit-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5913-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261019
+SUMMARY:CFP closes: Epitech Summit 2027 - Nice 2027
+DESCRIPTION:CFP: https://conference-hall.io/epitech-summit-2027\nWebsite: https://conference-hall.io/epitech-summit-2027\nStatus: closed (unverified)
+URL:https://conference-hall.io/epitech-summit-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5914-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261019
+SUMMARY:CFP closes: Epitech Summit 2027 - Rennes 2027
+DESCRIPTION:CFP: https://conference-hall.io/epitech-summit-2027\nWebsite: https://conference-hall.io/epitech-summit-2027\nStatus: closed (unverified)
+URL:https://conference-hall.io/epitech-summit-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5915-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261019
+SUMMARY:CFP closes: Epitech Summit 2027 - Strasbourg 2027
+DESCRIPTION:CFP: https://conference-hall.io/epitech-summit-2027\nWebsite: https://conference-hall.io/epitech-summit-2027\nStatus: closed (unverified)
+URL:https://conference-hall.io/epitech-summit-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5916-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261019
+SUMMARY:CFP closes: Epitech Summit 2027 - Toulouse 2027
+DESCRIPTION:CFP: https://conference-hall.io/epitech-summit-2027\nWebsite: https://conference-hall.io/epitech-summit-2027\nStatus: closed (unverified)
+URL:https://conference-hall.io/epitech-summit-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5917-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261001
+SUMMARY:CFP closes: Fabric February 2027
+DESCRIPTION:CFP: https://sessionize.com/fabric-february-2027\nWebsite: https://www.fabricfebruary.com/\nStatus: closed (unverified)
+URL:https://sessionize.com/fabric-february-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5918-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:CFP closes: Quarkus:Dev 2027
+DESCRIPTION:CFP: https://sessionize.com/quarkusdev2027/\nWebsite: https://github.com/quarkusio/quarkus/discussions/57248\nStatus: closed (unverified)
+URL:https://sessionize.com/quarkusdev2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5919-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261011
+SUMMARY:CFP closes: Swetugg Stockholm 2027
+DESCRIPTION:CFP: https://sessionize.com/swetugg-stockholm-2027/\nWebsite: http://www.swetugg.se/\nStatus: closed (unverified)
+URL:https://sessionize.com/swetugg-stockholm-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5921-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261019
+SUMMARY:CFP closes: Epitech Summit 2027 - La Réunion 2027
+DESCRIPTION:CFP: https://conference-hall.io/epitech-summit-2027\nWebsite: https://conference-hall.io/epitech-summit-2027\nStatus: closed (unverified)
+URL:https://conference-hall.io/epitech-summit-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5924-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20260915
+SUMMARY:CFP closes: Cloud Tech Tallinn 2027
+DESCRIPTION:CFP: https://sessionize.com/cloud-tech-tallinn-2027\nWebsite: https://cloudtechtallinn.com/\nStatus: closed (unverified)
+URL:https://sessionize.com/cloud-tech-tallinn-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5925-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270107
+SUMMARY:CFP closes: Conf42 FinOps 2027
+DESCRIPTION:CFP: https://cfp.ninja/e/conf42-finops-2027\nWebsite: https://www.conf42.com/finops2027\nStatus: open (unverified)
+URL:https://cfp.ninja/e/conf42-finops-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5926-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261019
+SUMMARY:CFP closes: Epitech Summit 2027 - Paris 2027
+DESCRIPTION:CFP: https://conference-hall.io/epitech-summit-2027\nWebsite: https://conference-hall.io/epitech-summit-2027\nStatus: closed (unverified)
+URL:https://conference-hall.io/epitech-summit-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5928-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270108
+SUMMARY:CFP closes: DevFest Stockholm 2027
+DESCRIPTION:CFP: https://app.advocu.com/public/gde/events/6af20a16ac782e9f31fbf4d8\nWebsite: https://www.devfest-stockholm.com/\nStatus: open (unverified)
+URL:https://app.advocu.com/public/gde/events/6af20a16ac782e9f31fbf4d8
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5929-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270205
+SUMMARY:CFP closes: HalfStack Phoenix 2027
+DESCRIPTION:CFP: https://halfstackconf.com/cfp\nWebsite: https://halfstackconf.com/phoenix/\nStatus: open (unverified)
+URL:https://halfstackconf.com/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5930-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:CFP closes: DevFest Rīga 2027
+DESCRIPTION:CFP: https://app.advocu.com/events/6af5696ba12308ce93c3e833\nWebsite: https://gdg.community.dev/events/details/google-gdg-riga-presents-devfest-riga-2027/\nStatus: open (unverified)
+URL:https://app.advocu.com/events/6af5696ba12308ce93c3e833
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5931-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270110
+SUMMARY:CFP closes: Wintertech '27 2027
+DESCRIPTION:CFP: https://sessionize.com/wintertech-27\nWebsite: https://wintertech.it\nStatus: open (unverified)
+URL:https://sessionize.com/wintertech-27
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5932-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20260930
+SUMMARY:CFP closes: Jfokus 2027
+DESCRIPTION:CFP: https://sessionize.com/jfokus-2027/\nWebsite: https://www.jfokus.se\nStatus: closed (unverified)
+URL:https://sessionize.com/jfokus-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5934-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20260918
+SUMMARY:CFP closes: AI DevWorld 2027
+DESCRIPTION:CFP: https://sessionize.com/aidevworld-2027\nWebsite: https://aidevworld.com\nStatus: closed (unverified)
+URL:https://sessionize.com/aidevworld-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5935-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20260918
+SUMMARY:CFP closes: Developer Week 2027
+DESCRIPTION:CFP: https://www.developerweek.com/speakers/apply-to-speak\nWebsite: https://www.developerweek.com\nStatus: closed (unverified)
+URL:https://www.developerweek.com/speakers/apply-to-speak
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5936-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20260918
+SUMMARY:CFP closes: DeveloperWeek 2027
+DESCRIPTION:CFP: https://sessionize.com/developerweek-2027\nWebsite: https://www.developerweek.com\nStatus: closed (unverified)
+URL:https://sessionize.com/developerweek-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5937-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20260831
+SUMMARY:CFP closes: ELDK27 - Experts Live Denmark 2027
+DESCRIPTION:CFP: https://sessionize.com/eldk27\nWebsite: https://eldk27.expertslive.dk\nStatus: closed (unverified)
+URL:https://sessionize.com/eldk27
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5938-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20260918
+SUMMARY:CFP closes: OpsWorld 2027
+DESCRIPTION:CFP: https://sessionize.com/opsworld-2027\nWebsite: https://www.developerweek.com/ai-devworld/\nStatus: closed (unverified)
+URL:https://sessionize.com/opsworld-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5939-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20260918
+SUMMARY:CFP closes: ProductWorld 2027
+DESCRIPTION:CFP: https://sessionize.com/productworld-2027\nWebsite: https://productworld.co/\nStatus: closed (unverified)
+URL:https://sessionize.com/productworld-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5941-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261115
+SUMMARY:CFP closes: ContainerDays & AI Context London 2027
+DESCRIPTION:CFP: https://sessionize.com/london-containerdays-and-ai-context-2027\nWebsite: https://pretix.eu/docklandmedia/cdsaicontextlondon27/\nStatus: closed (unverified)
+URL:https://sessionize.com/london-containerdays-and-ai-context-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5942-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261203
+SUMMARY:CFP closes: DynamicsCon Regional: Europe 2027
+DESCRIPTION:CFP: https://sessionize.com/dynamicscon-regional-europe-2027\nWebsite: https://dynamicscon.com/regionals/\nStatus: closed (unverified)
+URL:https://sessionize.com/dynamicscon-regional-europe-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5943-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261108
+SUMMARY:CFP closes: CERN PGDay 2027
+DESCRIPTION:CFP: https://indico.cern.ch/event/1720940/abstracts/\nWebsite: https://www.swisspug.org/cern-pgday-2026.html\nStatus: closed (unverified)
+URL:https://indico.cern.ch/event/1720940/abstracts/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5945-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20260828
+SUMMARY:CFP closes: Dynatrace Perform 2027
+DESCRIPTION:CFP: https://appv2.sessionboard.com/submit/perform-2027/6d9d72fe-ae00-4553-8d33-48724216863b\nWebsite: https://www.dynatrace.com/perform/\nStatus: closed (unverified)
+URL:https://appv2.sessionboard.com/submit/perform-2027/6d9d72fe-ae00-4553-8d33-48724216863b
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5946-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20260917
+SUMMARY:CFP closes: Power BI Summit 16. - 17. Februar 2027
+DESCRIPTION:CFP: https://sessionize.com/power-bi-summit-16-17-februar-2027\nWebsite: https://events.m365-summits.de/PowerBISummit1617Februar2027\nStatus: closed (unverified)
+URL:https://sessionize.com/power-bi-summit-16-17-februar-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5947-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270121
+SUMMARY:CFP closes: Conf42 Software Factory 2027
+DESCRIPTION:CFP: https://cfp.ninja/e/conf42-softwarefactory-2027\nWebsite: https://www.conf42.com/softwarefactory2027\nStatus: open (unverified)
+URL:https://cfp.ninja/e/conf42-softwarefactory-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5948-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261206
+SUMMARY:CFP closes: Open Source Forum 2027
+DESCRIPTION:CFP: https://sessionize.com/open-source-forum-2027/\nWebsite: https://events.linuxfoundation.org/aswf-open-source-forum/\nStatus: closed (unverified)
+URL:https://sessionize.com/open-source-forum-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5949-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261101
+SUMMARY:CFP closes: Touraine Tech 2027
+DESCRIPTION:CFP: https://conference-hall.io/touraine-tech-2027\nWebsite: https://touraine.tech/\nStatus: closed (unverified)
+URL:https://conference-hall.io/touraine-tech-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5950-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261205
+SUMMARY:CFP closes: Autoresearch Berlin Conference 2027
+DESCRIPTION:CFP: https://pretalx.com/autoresearch-berlin-2027/cfp\nWebsite: https://pretalx.com/autoresearch-berlin-2027/\nStatus: closed (unverified)
+URL:https://pretalx.com/autoresearch-berlin-2027/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5951-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270115
+SUMMARY:CFP closes: Experience Global Power Platform & Agent Bootcamp 2027
+DESCRIPTION:CFP: https://sessionize.com/GPPB-2027-Copenhagen-Denmark/\nWebsite: https://www.powerplatformbootcamp.com/2027/location-detail/?id=fe7be890-a9b8-f111-aad2-000d3ae9a84f&city=Copenhagen\nStatus: open (unverified)
+URL:https://sessionize.com/GPPB-2027-Copenhagen-Denmark/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5952-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270103
+SUMMARY:CFP closes: Global Power Platform & Agent Bootcamp Polish Edition Online 2027
+DESCRIPTION:CFP: https://sessionize.com/gppb2027pl/\nWebsite: https://events.teams.microsoft.com/event/12b6322d-fa03-4f5d-8da2-6082a7bef4c0@c35399f0-5ea9-4b99-b28c-2e01481c1b07\nStatus: open (unverified)
+URL:https://sessionize.com/gppb2027pl/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5953-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270205
+SUMMARY:CFP closes: Global Power Platform and Agentic AI Summit 2027
+DESCRIPTION:CFP: https://sessionize.com/global-power-platform-bootcamp-2027-aba/\nWebsite: https://www.poweraisummit.com/\nStatus: open (unverified)
+URL:https://sessionize.com/global-power-platform-bootcamp-2027-aba/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5954-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261215
+SUMMARY:CFP closes: Global Power Platform Bootcamp Barcelona 2027
+DESCRIPTION:CFP: https://sessionize.com/global-power-platform-bootcamp-barcelona2027/\nWebsite: https://powerplatformbcn.cat\nStatus: closed (unverified)
+URL:https://sessionize.com/global-power-platform-bootcamp-barcelona2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5955-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270121
+SUMMARY:CFP closes: Power Platform Bootcamp Valencia 2027
+DESCRIPTION:CFP: https://sessionize.com/powerplatform-bootcamp-valencia-2027\nWebsite: https://www.powerplatformbootcamp.com/2027/location-detail/?id=73d3eaec-5bc1-f111-aad2-000d3ae9a84f&city=Valencia\nStatus: open (unverified)
+URL:https://sessionize.com/powerplatform-bootcamp-valencia-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5956-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261023
+SUMMARY:CFP closes: Voxxed Days Ticino 2027
+DESCRIPTION:CFP: https://vdt27.cfp.dev/\nWebsite: https://voxxeddays.com/ticino/\nStatus: closed (unverified)
+URL:https://vdt27.cfp.dev/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5957-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20260930
+SUMMARY:CFP closes: DDD Melbourne 2027
+DESCRIPTION:CFP: https://sessionize.com/ddd-melbourne-2027\nWebsite: https://www.dddmelbourne.com/\nStatus: closed (unverified)
+URL:https://sessionize.com/ddd-melbourne-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5958-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270118
+SUMMARY:CFP closes: Global AI Bootcamp 2027
+DESCRIPTION:CFP: https://sessionize.com/global-ai-bootcamp-castellon-2027/\nWebsite: https://globalai.es/\nStatus: open (unverified)
+URL:https://sessionize.com/global-ai-bootcamp-castellon-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5959-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270104
+SUMMARY:CFP closes: Global Power Platform & Agent Bootcamp 2027
+DESCRIPTION:CFP: https://sessionize.com/global-power-platform-agent-bootcamp/\nWebsite: https://GPPB-Bulgaria-2027.eventbrite.com\nStatus: open (unverified)
+URL:https://sessionize.com/global-power-platform-agent-bootcamp/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5960-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270120
+SUMMARY:CFP closes: Global Power Platform & Agent Bootcamp Madrid 2027
+DESCRIPTION:CFP: https://sessionize.com/global-power-platform-bootcamp-madrid-2027\nWebsite: https://www.meetup.com/es-ES/Power-Platform-Madrid/\nStatus: open (unverified)
+URL:https://sessionize.com/global-power-platform-bootcamp-madrid-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5961-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261230
+SUMMARY:CFP closes: Global Power Platform & Agent Bootcamp NDAC Online 2027
+DESCRIPTION:CFP: https://sessionize.com/global-power-platform-ndac/\nWebsite: https://ndac.community/\nStatus: open (unverified)
+URL:https://sessionize.com/global-power-platform-ndac/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5962-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270131
+SUMMARY:CFP closes: Global Power Platform Bootcamp 2027
+DESCRIPTION:CFP: https://sessionize.com/gppb-pune-2027/\nWebsite: https://luma.com/cfuiv5fw\nStatus: open (unverified)
+URL:https://sessionize.com/gppb-pune-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5963-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270207
+SUMMARY:CFP closes: Global Power Platform Bootcamp Alicante 2027
+DESCRIPTION:CFP: https://sessionize.com/global-power-platform-bootcamp-alicante-2027/\nWebsite: https://globalpowerplatformbootcamp2027alicante.eventbrite.es\nStatus: open (unverified)
+URL:https://sessionize.com/global-power-platform-bootcamp-alicante-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5964-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270118
+SUMMARY:CFP closes: Global Power Platform Bootcamp Castelló de la Plana 2027
+DESCRIPTION:CFP: https://sessionize.com/global-power-platform-bootcamp-castellon-2027/\nWebsite: https://www.powerplatformcastellon.es/\nStatus: open (unverified)
+URL:https://sessionize.com/global-power-platform-bootcamp-castellon-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5966-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20260930
+SUMMARY:CFP closes: Code Remix Summit 2027
+DESCRIPTION:CFP: https://sessionize.com/ai-software-factory-summit-2027\nWebsite: https://coderemix.ai\nStatus: closed (unverified)
+URL:https://sessionize.com/ai-software-factory-summit-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5967-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261215
+SUMMARY:CFP closes: ContainerDays AI Context Warsaw 2027
+DESCRIPTION:CFP: https://sessionize.com/containerdays-ai-context-warsaw-2027/\nWebsite: https://www.containerdays.io/containerdays-warsaw-2027/\nStatus: closed (unverified)
+URL:https://sessionize.com/containerdays-ai-context-warsaw-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5968-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261004
+SUMMARY:CFP closes: SQL Konferenz 2027
+DESCRIPTION:CFP: https://sessionize.com/sql-konferenz-2027\nWebsite: https://sqlkonferenz.de\nStatus: closed (unverified)
+URL:https://sessionize.com/sql-konferenz-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5970-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261102
+SUMMARY:CFP closes: AlpOSS 2027
+DESCRIPTION:CFP: https://pretalx.com/alposs-2027/cfp\nWebsite: https://alposs.fr/\nStatus: closed (unverified)
+URL:https://pretalx.com/alposs-2027/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5971-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261030
+SUMMARY:CFP closes: Axe-con 2027
+DESCRIPTION:CFP: https://www.deque.com/axe-con/call-for-presenters/\nWebsite: https://www.deque.com/axe-con/\nStatus: closed (unverified)
+URL:https://www.deque.com/axe-con/call-for-presenters/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5972-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261129
+SUMMARY:CFP closes: Embedded Testing 2027
+DESCRIPTION:CFP: https://pretalx.com/embedded-testing-27/cfp\nWebsite: https://embedded-testing.de/\nStatus: closed (unverified)
+URL:https://pretalx.com/embedded-testing-27/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5973-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261120
+SUMMARY:CFP closes: Apres-Cyber Slopes Summit 2027
+DESCRIPTION:CFP: https://sessionize.com/apres-cyber-slopes-summit-2027/\nWebsite: http://aprescyber.com\nStatus: closed (unverified)
+URL:https://sessionize.com/apres-cyber-slopes-summit-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5974-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20260920
+SUMMARY:CFP closes: ConFoo 2027
+DESCRIPTION:CFP: https://confoo.ca/en/2027/call-for-papers\nWebsite: https://confoo.ca/en/2025\nStatus: closed (unverified)
+URL:https://confoo.ca/en/2027/call-for-papers
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5975-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20260920
+SUMMARY:CFP closes: ConFoo Montreal 2027
+DESCRIPTION:CFP: https://confoo.ca/en/2027/call-for-papers\nWebsite: https://confoo.ca/en/2024\nStatus: closed (unverified)
+URL:https://confoo.ca/en/2027/call-for-papers
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5976-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20260930
+SUMMARY:CFP closes: Norfolk Developers Conference 2027
+DESCRIPTION:CFP: https://sessionize.com/nordevcon-2027\nWebsite: https://nordevcon.com\nStatus: closed (unverified)
+URL:https://sessionize.com/nordevcon-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5977-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261004
+SUMMARY:CFP closes: PlatformCon Live Day San Francisco 2027
+DESCRIPTION:CFP: https://sessionize.com/platformcon-live-day-san-francisco\nWebsite: https://sanfrancisco.platformcon.com/\nStatus: closed (unverified)
+URL:https://sessionize.com/platformcon-live-day-san-francisco
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5978-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270127
+SUMMARY:CFP closes: SREday Warsaw 2027 Q1 2027
+DESCRIPTION:CFP: https://cfp.ninja/e/sreday-2027-warsaw-q1\nWebsite: https://sreday.com/2027-warsaw-q1/\nStatus: open (unverified)
+URL:https://cfp.ninja/e/sreday-2027-warsaw-q1
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5979-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261115
+SUMMARY:CFP closes: BSides Tirol 2027
+DESCRIPTION:CFP: https://pretalx.com/bsides-tirol-2027/cfp\nWebsite: https://www.bsides.tirol/\nStatus: closed (unverified)
+URL:https://pretalx.com/bsides-tirol-2027/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5980-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270207
+SUMMARY:CFP closes: Databricks Skåne Meetup 2027
+DESCRIPTION:CFP: https://sessionize.com/databricks-skane-meetup-feb-2027/\nWebsite: https://usergroups.databricks.com/skane-databricks-user-group/\nStatus: open (unverified)
+URL:https://sessionize.com/databricks-skane-meetup-feb-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5981-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20260831
+SUMMARY:CFP closes: Elastic{ON} 2027
+DESCRIPTION:CFP: https://sessionize.com/elasticon-tour/\nWebsite: https://www.elastic.co/events/elasticon/paris\nStatus: closed (unverified)
+URL:https://sessionize.com/elasticon-tour/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5982-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270128
+SUMMARY:CFP closes: PLATFORMday NYC 2027 Q1 2027
+DESCRIPTION:CFP: https://cfp.ninja/e/platformday-2027-nyc-q1\nWebsite: https://platformday.com/2027-nyc-q1/\nStatus: open (unverified)
+URL:https://cfp.ninja/e/platformday-2027-nyc-q1
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5983-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270201
+SUMMARY:CFP closes: Adopting Bitcoin Cape Town 2027
+DESCRIPTION:CFP: https://pretalx.com/abct27/cfp\nWebsite: https://pretalx.com/abct27/\nStatus: open (unverified)
+URL:https://pretalx.com/abct27/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5984-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261102
+SUMMARY:CFP closes: BOB 2027
+DESCRIPTION:CFP: https://pretalx.com/bob-2027/cfp\nWebsite: https://bobkonf.de/2027/en/\nStatus: closed (unverified)
+URL:https://pretalx.com/bob-2027/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5985-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261129
+SUMMARY:CFP closes: Infra Friday 2027
+DESCRIPTION:CFP: https://sessionize.com/infrafriday2027pn/\nWebsite: https://infrafriday2027pn.1nn0va.it/\nStatus: closed (unverified)
+URL:https://sessionize.com/infrafriday2027pn/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5986-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261231
+SUMMARY:CFP closes: M365 Community Day St. Louis 2027
+DESCRIPTION:CFP: https://sessionize.com/m365-community-day-st-louis-2027/\nWebsite: https://www.communitydays.org/event/2026-05-01/m365-community-day-st-louis\nStatus: open (unverified)
+URL:https://sessionize.com/m365-community-day-st-louis-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5987-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261015
+SUMMARY:CFP closes: PyCon Namibia 2027
+DESCRIPTION:CFP: https://pretalx.com/pycon-namibia-2027/cfp\nWebsite: https://na.pycon.org/\nStatus: closed (unverified)
+URL:https://pretalx.com/pycon-namibia-2027/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5988-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270129
+SUMMARY:CFP closes: SREday NYC 2027 Q1 2027
+DESCRIPTION:CFP: https://cfp.ninja/e/sreday-2027-nyc-q1\nWebsite: https://sreday.com/2027-nyc-q1/\nStatus: open (unverified)
+URL:https://cfp.ninja/e/sreday-2027-nyc-q1
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5989-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270108
+SUMMARY:CFP closes: BSides Monterrey 2027
+DESCRIPTION:CFP: https://sessionize.com/bsidesmty-2027/\nWebsite: https://bsidesmty.com\nStatus: open (unverified)
+URL:https://sessionize.com/bsidesmty-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5990-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270131
+SUMMARY:CFP closes: Coderioja-2027 2027
+DESCRIPTION:CFP: https://sessionize.com/coderioja-2027\nWebsite: https://www.coderioja.com/\nStatus: open (unverified)
+URL:https://sessionize.com/coderioja-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5991-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261213
+SUMMARY:CFP closes: dataMinds Saturday 2027
+DESCRIPTION:CFP: https://sessionize.com/dataminds-saturday-2027/\nWebsite: https://datamindssaturday.be/\nStatus: closed (unverified)
+URL:https://sessionize.com/dataminds-saturday-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5992-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270117
+SUMMARY:CFP closes: DDD North 2027
+DESCRIPTION:CFP: https://sessionize.com/ddd-north-2026-copy\nWebsite: https://www.dddnorth.co.uk\nStatus: open (unverified)
+URL:https://sessionize.com/ddd-north-2026-copy
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5993-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270110
+SUMMARY:CFP closes: Hamburg Python Pizza 2027
+DESCRIPTION:CFP: https://docs.google.com/forms/d/e/1FAIpQLSdTdYXdgDPnmpgZYU-Z3xK4VWmMwbHJCBNHd5xB2CRxIyCxTw/viewform\nWebsite: https://hamburg.python.pizza/\nStatus: open (unverified)
+URL:https://docs.google.com/forms/d/e/1FAIpQLSdTdYXdgDPnmpgZYU-Z3xK4VWmMwbHJCBNHd5xB2CRxIyCxTw/viewform
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5994-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261222
+SUMMARY:CFP closes: PyData Venice Day 2027
+DESCRIPTION:CFP: https://sessionize.com/pydata-venice-day/\nWebsite: https://venice.pydata.org/pydata-venice-day-27/\nStatus: closed (unverified)
+URL:https://sessionize.com/pydata-venice-day/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5996-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270130
+SUMMARY:CFP closes: Azure AI Connect Online 2027
+DESCRIPTION:CFP: https://sessionize.com/azure-ai-connect-2027/\nWebsite: https://www.ai-athens.gr\nStatus: open (unverified)
+URL:https://sessionize.com/azure-ai-connect-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5997-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270131
+SUMMARY:CFP closes: BizApps LATAM Summit 2027
+DESCRIPTION:CFP: https://sessionize.com/bizappslatamsummit-27/\nWebsite: https://bizappslatamsummit.com\nStatus: open (unverified)
+URL:https://sessionize.com/bizappslatamsummit-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5998-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261108
+SUMMARY:CFP closes: FOSS Backstage 2027
+DESCRIPTION:CFP: https://pretalx.com/fossback27/cfp\nWebsite: https://24.foss-backstage.de/\nStatus: closed (unverified)
+URL:https://pretalx.com/fossback27/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-5999-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20260914
+SUMMARY:CFP closes: JavaLand 2027
+DESCRIPTION:CFP: https://www.javaland.eu/en/speaking/\nWebsite: https://www.javaland.eu/en/home/\nStatus: closed (unverified)
+URL:https://www.javaland.eu/en/speaking/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6000-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270202
+SUMMARY:CFP closes: LLMday NYC 2027 Q1 2027
+DESCRIPTION:CFP: https://cfp.ninja/e/llmday-2027-nyc-q1\nWebsite: https://llmday.com/2027-nyc-q1/\nStatus: open (unverified)
+URL:https://cfp.ninja/e/llmday-2027-nyc-q1
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6001-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261018
+SUMMARY:CFP closes: Mountain Camp 2027
+DESCRIPTION:CFP: https://pretalx.com/mountain-camp-2027/cfp\nWebsite: https://drupalmountaincamp.ch\nStatus: closed (unverified)
+URL:https://pretalx.com/mountain-camp-2027/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6005-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261020
+SUMMARY:CFP closes: Test Automation Days 2027
+DESCRIPTION:CFP: https://www.testautomationdays.com/call-for-cases\nWebsite: https://www.testautomationdays.com\nStatus: closed (unverified)
+URL:https://www.testautomationdays.com/call-for-cases
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6006-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270204
+SUMMARY:CFP closes: Conf42 Site Reliability Engineering (SRE) 2027
+DESCRIPTION:CFP: https://cfp.ninja/e/conf42-sre-2027\nWebsite: https://www.conf42.com/sre2026\nStatus: open (unverified)
+URL:https://cfp.ninja/e/conf42-sre-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6007-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270123
+SUMMARY:CFP closes: BSidesZagreb 2027
+DESCRIPTION:CFP: https://sessionize.com/bsideszagreb-2027/\nWebsite: https://www.bsideszagreb.com/\nStatus: open (unverified)
+URL:https://sessionize.com/bsideszagreb-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6008-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261023
+SUMMARY:CFP closes: Voxxed Days CERN 2027
+DESCRIPTION:CFP: https://vdcern27.cfp.dev/\nWebsite: https://cern.voxxeddays.com/\nStatus: closed (unverified)
+URL:https://vdcern27.cfp.dev/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6009-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261206
+SUMMARY:CFP closes: Winterkongress 2027
+DESCRIPTION:CFP: https://pretalx.com/wk27/submit/\nWebsite: https://www.winterkongress.ch/\nStatus: closed (unverified)
+URL:https://pretalx.com/wk27/submit/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6010-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261115
+SUMMARY:CFP closes: Adaptive Organizations meet Architecture 2027
+DESCRIPTION:CFP: https://sessionize.com/adaptive-organizations-meet-architecture/\nWebsite: https://agile-meets-architecture.com/\nStatus: closed (unverified)
+URL:https://sessionize.com/adaptive-organizations-meet-architecture/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6011-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270131
+SUMMARY:CFP closes: Global AI Bootcamp 2027 Valencia 2027
+DESCRIPTION:CFP: https://sessionize.com/global-ai-bootcamp-2027-valencia\nWebsite: https://globalai.community/e/4gqz0wm2\nStatus: open (unverified)
+URL:https://sessionize.com/global-ai-bootcamp-2027-valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6013-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270115
+SUMMARY:CFP closes: AWS Women's Community Summit 2027
+DESCRIPTION:CFP: https://sessionize.com/aws-san-francisco-womens-summit\nWebsite: https://awsbayarea.com/community-day/2027-womens-summit/\nStatus: open (unverified)
+URL:https://sessionize.com/aws-san-francisco-womens-summit
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6014-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261122
+SUMMARY:CFP closes: FABCON 2027 & SQLCON 2027 - SESSIONS 2027
+DESCRIPTION:CFP: https://sessionize.com/fabcon-2027-sqlcon-2027-sessions\nWebsite: https://fabriccon.com\nStatus: closed (unverified)
+URL:https://sessionize.com/fabcon-2027-sqlcon-2027-sessions
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6015-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20260925
+SUMMARY:CFP closes: FABCON 2027 & SQLCON 2027 - WORKSHOPS 2027
+DESCRIPTION:CFP: https://sessionize.com/fabcon-2027-sqlcon-2027-workshops\nWebsite: https://fabriccon.com\nStatus: closed (unverified)
+URL:https://sessionize.com/fabcon-2027-sqlcon-2027-workshops
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6016-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261130
+SUMMARY:CFP closes: FOSSASIA Summit 2027
+DESCRIPTION:CFP: https://eventyay.com/fossasia/summit2027/\nWebsite: https://eventyay.com/e/4c0e0c27\nStatus: closed (unverified)
+URL:https://eventyay.com/fossasia/summit2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6018-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261130
+SUMMARY:CFP closes: FOSSASIA PGDay 2027
+DESCRIPTION:CFP: https://eventyay.com/fossasia/pgday2027/cfp\nWebsite: https://summit.fossasia.org/pgday\nStatus: closed (unverified)
+URL:https://eventyay.com/fossasia/pgday2027/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6019-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261101
+SUMMARY:CFP closes: FOSSGIS-Konferenz 2027
+DESCRIPTION:CFP: https://pretalx.com/fossgis2027/cfp\nWebsite: https://pretalx.com/fossgis2027/\nStatus: closed (unverified)
+URL:https://pretalx.com/fossgis2027/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6020-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261213
+SUMMARY:CFP closes: Incontro DevOps Italia (IDI) 2027
+DESCRIPTION:CFP: https://sessionize.com/incontro-devops-italia-idi-2027\nWebsite: https://2025.incontrodevops.it\nStatus: closed (unverified)
+URL:https://sessionize.com/incontro-devops-italia-idi-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6021-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261119
+SUMMARY:CFP closes: INTED 2027
+DESCRIPTION:CFP: https://iated.org/inted/call_for_abstracts\nWebsite: https://iated.org/inted\nStatus: closed (unverified)
+URL:https://iated.org/inted/call_for_abstracts
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6022-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261030
+SUMMARY:CFP closes: Navigate 2027
+DESCRIPTION:CFP: https://sessionize.com/navigate-2027\nWebsite: https://navigate-kongress.de/\nStatus: closed (unverified)
+URL:https://sessionize.com/navigate-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6023-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261023
+SUMMARY:CFP closes: Voxxed Days Zurich 2027
+DESCRIPTION:CFP: https://vdz27.cfp.dev/\nWebsite: https://voxxeddays.com/zurich/\nStatus: closed (unverified)
+URL:https://vdz27.cfp.dev/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6024-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261023
+SUMMARY:CFP closes: Voxxed Days Zürich 2027
+DESCRIPTION:CFP: https://vdz27.cfp.dev/#/login\nWebsite: https://vdz27.voxxeddays.ch\nStatus: closed (unverified)
+URL:https://vdz27.cfp.dev/#/login
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6025-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261012
+SUMMARY:CFP closes: Future Tech 2027
+DESCRIPTION:CFP: https://sessionize.com/future-tech-2027\nWebsite: https://futuretech.nl/\nStatus: closed (unverified)
+URL:https://sessionize.com/future-tech-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6029-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20260828
+SUMMARY:CFP closes: Monster Scale Summit 2027
+DESCRIPTION:CFP: https://sessionize.com/monster-scale-summit-2027\nWebsite: https://www.scylladb.com/summit\nStatus: closed (unverified)
+URL:https://sessionize.com/monster-scale-summit-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6030-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261130
+SUMMARY:CFP closes: AzureDay 2027
+DESCRIPTION:CFP: https://sessionize.com/azureday-poland-2027/\nWebsite: https://azureday.pl\nStatus: closed (unverified)
+URL:https://sessionize.com/azureday-poland-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6031-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20251016
+SUMMARY:CFP closes: DecompileD 2027
+DESCRIPTION:CFP: https://sessionize.com/decompiled-2027/\nWebsite: https://decompiled.de/\nStatus: closed (unverified)
+URL:https://sessionize.com/decompiled-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6032-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261122
+SUMMARY:CFP closes: DevFest Nantes 2027
+DESCRIPTION:CFP: https://conference-hall.io/devfest-nantes-2027\nWebsite: https://devfest.gdgnantes.com/en/\nStatus: closed (unverified)
+URL:https://conference-hall.io/devfest-nantes-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6034-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261112
+SUMMARY:CFP closes: Bsides Limburg 2027
+DESCRIPTION:CFP: https://pretalx.com/bsides-limburg-2027/cfp\nWebsite: https://www.bsides-limburg.be/\nStatus: closed (unverified)
+URL:https://pretalx.com/bsides-limburg-2027/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6035-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261220
+SUMMARY:CFP closes: Codemotion Roma 2027
+DESCRIPTION:CFP: https://sessionize.com/codemotion-roma-2027\nWebsite: https://conferences.codemotion.com/roma/\nStatus: closed (unverified)
+URL:https://sessionize.com/codemotion-roma-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6036-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261115
+SUMMARY:CFP closes: DataTune 2027
+DESCRIPTION:CFP: https://sessionize.com/datatune-2027/\nWebsite: https://www.datatuneconf.com/\nStatus: closed (unverified)
+URL:https://sessionize.com/datatune-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6038-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261214
+SUMMARY:CFP closes: Pycon SK 2027
+DESCRIPTION:CFP: https://pycon.sk/cfp/\nWebsite: https://2024.pycon.sk\nStatus: closed (unverified)
+URL:https://pycon.sk/cfp/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6039-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270103
+SUMMARY:CFP closes: Cloud Native Rejekts 2027
+DESCRIPTION:CFP: https://sessionize.com/cloud-native-rejekts-eu-2027/\nWebsite: https://cloud-native.rejekts.io/\nStatus: open (unverified)
+URL:https://sessionize.com/cloud-native-rejekts-eu-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6040-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261201
+SUMMARY:CFP closes: Maintainer Summit: KubeCon + CloudNativeCon Europe 2027
+DESCRIPTION:CFP: https://sessionize.com/maintainer-summit-eu-2027/\nWebsite: https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/features-add-ons/maintainer-summit/\nStatus: closed (unverified)
+URL:https://sessionize.com/maintainer-summit-eu-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6041-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261018
+SUMMARY:CFP closes: Agentics Day: MCP + Agents Europe 2027
+DESCRIPTION:CFP: https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/agentics-day-mcp-agents/#call-for-proposals\nWebsite: https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/agentics-day-mcp-agents/\nStatus: closed (unverified)
+URL:https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/agentics-day-mcp-agents/#call-for-proposals
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6042-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261018
+SUMMARY:CFP closes: ArgoCon Europe 2027
+DESCRIPTION:CFP: https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/argocon/#call-for-proposals\nWebsite: https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/argocon/\nStatus: closed (unverified)
+URL:https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/argocon/#call-for-proposals
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6043-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261018
+SUMMARY:CFP closes: BackstageCon Europe 2027
+DESCRIPTION:CFP: https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/backstagecon/#call-for-proposals\nWebsite: https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/backstagecon/\nStatus: closed (unverified)
+URL:https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/backstagecon/#call-for-proposals
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6044-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261018
+SUMMARY:CFP closes: Buildpacks Summit Europe 2027
+DESCRIPTION:CFP: https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/buildpacks-summit/#call-for-proposals\nWebsite: https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/buildpacks-summit/\nStatus: closed (unverified)
+URL:https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/buildpacks-summit/#call-for-proposals
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6045-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261018
+SUMMARY:CFP closes: CiliumCon Europe 2027
+DESCRIPTION:CFP: https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/ciliumcon/#call-for-proposals\nWebsite: https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/ciliumcon/\nStatus: closed (unverified)
+URL:https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/ciliumcon/#call-for-proposals
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6046-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261018
+SUMMARY:CFP closes: Cloud Native AI + Inference Day Europe 2027
+DESCRIPTION:CFP: https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/cloud-native-ai-inference-day-europe/#call-for-proposals\nWebsite: https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/cloud-native-ai-inference-day-europe/\nStatus: closed (unverified)
+URL:https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/cloud-native-ai-inference-day-europe/#call-for-proposals
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6048-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261018
+SUMMARY:CFP closes: FluxCon Europe 2027
+DESCRIPTION:CFP: https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/fluxcon/#call-for-proposals\nWebsite: https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/fluxcon/\nStatus: closed (unverified)
+URL:https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/fluxcon/#call-for-proposals
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6049-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261018
+SUMMARY:CFP closes: KeycloakCon Europe 2027
+DESCRIPTION:CFP: https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/keycloakcon/#call-for-proposals\nWebsite: https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/keycloakcon/\nStatus: closed (unverified)
+URL:https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/keycloakcon/#call-for-proposals
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6051-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261018
+SUMMARY:CFP closes: Kubernetes on Edge Day Europe 2027
+DESCRIPTION:CFP: https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/kubernetes-on-edge-day/#call-for-proposals\nWebsite: https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/kubernetes-on-edge-day/\nStatus: closed (unverified)
+URL:https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/kubernetes-on-edge-day/#call-for-proposals
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6052-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261018
+SUMMARY:CFP closes: NeoCloudCon Europe 2027
+DESCRIPTION:CFP: https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/neocloudcon/#call-for-proposals\nWebsite: https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/neocloudcon/\nStatus: closed (unverified)
+URL:https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/neocloudcon/#call-for-proposals
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6053-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261018
+SUMMARY:CFP closes: Observability Day Europe 2027
+DESCRIPTION:CFP: https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/observability-day/#call-for-proposals\nWebsite: https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/observability-day/\nStatus: closed (unverified)
+URL:https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/observability-day/#call-for-proposals
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6054-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261018
+SUMMARY:CFP closes: Open Source SecurityCon Europe 2027
+DESCRIPTION:CFP: https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/open-source-securitycon/#call-for-proposals\nWebsite: https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/open-source-securitycon/\nStatus: closed (unverified)
+URL:https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/open-source-securitycon/#call-for-proposals
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6055-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261018
+SUMMARY:CFP closes: Open Sovereign AI + Cloud Day Europe 2027
+DESCRIPTION:CFP: https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/open-sovereign-ai-cloud-day/#call-for-proposals\nWebsite: https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/open-sovereign-ai-cloud-day/\nStatus: closed (unverified)
+URL:https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/open-sovereign-ai-cloud-day/#call-for-proposals
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6057-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261018
+SUMMARY:CFP closes: OpenTofu Day Europe 2027
+DESCRIPTION:CFP: https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/opentofu-day/#call-for-proposals\nWebsite: https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/opentofu-day/\nStatus: closed (unverified)
+URL:https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/opentofu-day/#call-for-proposals
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6058-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261018
+SUMMARY:CFP closes: Platform Engineering Day Europe 2027
+DESCRIPTION:CFP: https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/platform-engineering-day/#call-for-proposals\nWebsite: https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/platform-engineering-day/\nStatus: closed (unverified)
+URL:https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/platform-engineering-day/#call-for-proposals
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6059-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270104
+SUMMARY:CFP closes: AI Context New York 2027
+DESCRIPTION:CFP: https://sessionize.com/ai-context-ny-co/\nWebsite: https://www.aicontextseries.com/new-york\nStatus: open (unverified)
+URL:https://sessionize.com/ai-context-ny-co/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6060-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261218
+SUMMARY:CFP closes: AppDevCon 2027
+DESCRIPTION:CFP: https://sessionize.com/dawn-conferences-2027/\nWebsite: http://appdevcon.nl/\nStatus: closed (unverified)
+URL:https://sessionize.com/dawn-conferences-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6061-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261218
+SUMMARY:CFP closes: Dawn Conferences 2027
+DESCRIPTION:CFP: https://sessionize.com/dawn-conferences-2027\nWebsite: https://dawn.tech/en/conferences\nStatus: closed (unverified)
+URL:https://sessionize.com/dawn-conferences-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6062-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261020
+SUMMARY:CFP closes: Digital Workplace Conference 2027
+DESCRIPTION:CFP: https://sessionize.com/DWCNZ-2027/\nWebsite: https://dwcnz.co.nz\nStatus: closed (unverified)
+URL:https://sessionize.com/DWCNZ-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6063-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261218
+SUMMARY:CFP closes: Dutch AI Conference 2027
+DESCRIPTION:CFP: https://sessionize.com/dawn-conferences-2027/\nWebsite: https://aiconference.nl\nStatus: closed (unverified)
+URL:https://sessionize.com/dawn-conferences-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6064-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261218
+SUMMARY:CFP closes: Dutch PHP Conference 2027
+DESCRIPTION:CFP: https://sessionize.com/dawn-conferences-2027\nWebsite: https://phpconference.nl\nStatus: closed (unverified)
+URL:https://sessionize.com/dawn-conferences-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6066-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270108
+SUMMARY:CFP closes: Nordic PGDay 2027
+DESCRIPTION:CFP: https://2027.nordicpgday.org/cfp\nWebsite: https://2025.nordicpgday.org\nStatus: open (unverified)
+URL:https://2027.nordicpgday.org/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6067-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261017
+SUMMARY:CFP closes: North American M365 Summit 16.- 17. March 2027
+DESCRIPTION:CFP: https://sessionize.com/north-american-m365-summit-16-17-march\nWebsite: https://events.m365-summits.de/NorthAmericanM365Summit1618Mrz2027\nStatus: closed (unverified)
+URL:https://sessionize.com/north-american-m365-summit-16-17-march
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6068-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261127
+SUMMARY:CFP closes: Programmable 2027
+DESCRIPTION:CFP: https://sessionize.com/programmable-2027-melbourne/\nWebsite: https://programmable.tech\nStatus: closed (unverified)
+URL:https://sessionize.com/programmable-2027-melbourne/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6069-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261213
+SUMMARY:CFP closes: WebDevCon 2027
+DESCRIPTION:CFP: https://sessionize.com/dawn-conferences-2027/\nWebsite: http://webdevcon.nl/\nStatus: closed (unverified)
+URL:https://sessionize.com/dawn-conferences-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6072-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270110
+SUMMARY:CFP closes: Agile France 2027
+DESCRIPTION:CFP: https://sessionize.com/agile-france-2027/\nWebsite: https://2027.conf.agile-france.org/\nStatus: open (unverified)
+URL:https://sessionize.com/agile-france-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6073-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270218
+SUMMARY:CFP closes: Conf42 DevSecOps 2027
+DESCRIPTION:CFP: https://cfp.ninja/e/conf42-devsecops-2027\nWebsite: https://www.conf42.com/devsecops2024\nStatus: open (unverified)
+URL:https://cfp.ninja/e/conf42-devsecops-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6074-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270110
+SUMMARY:CFP closes: PGDay Paris 2027
+DESCRIPTION:CFP: https://2027.pgday.paris/callforpapers/\nWebsite: https://2025.pgday.paris\nStatus: open (unverified)
+URL:https://2027.pgday.paris/callforpapers/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6075-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261127
+SUMMARY:CFP closes: Programmable Sydney 2027
+DESCRIPTION:CFP: https://sessionize.com/programmable-2027-sydney/\nWebsite: https://programmable.tech\nStatus: closed (unverified)
+URL:https://sessionize.com/programmable-2027-sydney/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6076-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:CFP closes: RubyConf AU 2027
+DESCRIPTION:CFP: https://sessionize.com/rubyconf-au-2027/\nWebsite: https://www.rubyconf.org.au\nStatus: closed (unverified)
+URL:https://sessionize.com/rubyconf-au-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6077-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270218
+SUMMARY:CFP closes: SREday London 2027 Q1 2027
+DESCRIPTION:CFP: https://cfp.ninja/e/sreday-2027-london-q1\nWebsite: https://sreday.com/2027-london-q1/\nStatus: open (unverified)
+URL:https://cfp.ninja/e/sreday-2027-london-q1
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6078-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270220
+SUMMARY:CFP closes: Umedev 2027
+DESCRIPTION:CFP: https://sessionize.com/umedev-2027/\nWebsite: https://umedev.org\nStatus: open (unverified)
+URL:https://sessionize.com/umedev-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6079-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20260920
+SUMMARY:CFP closes: Entrypoint 2027
+DESCRIPTION:CFP: https://pretalx.com/entrypoint-2027/cfp\nWebsite: https://entrypoint.fr/\nStatus: closed (unverified)
+URL:https://pretalx.com/entrypoint-2027/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6080-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261101
+SUMMARY:CFP closes: JSworld Conference 2027
+DESCRIPTION:CFP: https://tally.so/r/jaKrDY\nWebsite: https://jsworldconference.com\nStatus: closed (unverified)
+URL:https://tally.so/r/jaKrDY
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6081-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270207
+SUMMARY:CFP closes: AWS Community Day Australia Online 2027
+DESCRIPTION:CFP: https://sessionize.com/acdau-2027-online/\nWebsite: https://awscommunitydayaus.com/\nStatus: open (unverified)
+URL:https://sessionize.com/acdau-2027-online/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6082-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261231
+SUMMARY:CFP closes: BSides Rocket City 2027
+DESCRIPTION:CFP: https://sessionize.com/bsides-rocket-city2007/\nWebsite: https://bsidesrocketcity.org/\nStatus: open (unverified)
+URL:https://sessionize.com/bsides-rocket-city2007/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6083-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270115
+SUMMARY:CFP closes: Day of Data - Richmond 2027
+DESCRIPTION:CFP: https://sessionize.com/dayofdata-rva-2027/\nWebsite: https://dayofdata.org/richmond\nStatus: open (unverified)
+URL:https://sessionize.com/dayofdata-rva-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6085-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261026
+SUMMARY:CFP closes: PyCascades 2027
+DESCRIPTION:CFP: https://pretalx.com/pycascades-2027/cfp\nWebsite: https://www.pycascades.com\nStatus: closed (unverified)
+URL:https://pretalx.com/pycascades-2027/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6086-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261231
+SUMMARY:CFP closes: Social Developers Conference 2027
+DESCRIPTION:CFP: https://sessionize.com/social-developers-conference-2027/\nWebsite: https://socialdevelopersclub.de\nStatus: open (unverified)
+URL:https://sessionize.com/social-developers-conference-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6087-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261020
+SUMMARY:CFP closes: DrupalCon Orlando 2027
+DESCRIPTION:CFP: https://sessionize.com/drupalcon-orlando2027\nWebsite: https://events.drupal.org/orlando2027\nStatus: closed (unverified)
+URL:https://sessionize.com/drupalcon-orlando2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6089-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261123
+SUMMARY:CFP closes: DevFest Strasbourg 2027
+DESCRIPTION:CFP: https://conference-hall.io/devfest-strasbourg-2027\nWebsite: https://devfest.gdgstrasbourg.fr/\nStatus: closed (unverified)
+URL:https://conference-hall.io/devfest-strasbourg-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6090-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20260831
+SUMMARY:CFP closes: Elastic{ON} 2027
+DESCRIPTION:CFP: https://sessionize.com/elasticon-tour/\nWebsite: https://www.elastic.co/events/elasticon/paris\nStatus: closed (unverified)
+URL:https://sessionize.com/elasticon-tour/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6091-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261009
+SUMMARY:CFP closes: JavaOne 2027
+DESCRIPTION:CFP: https://reg.rf.oracle.com/flow/oracle/javaone27/cfpwelcome\nWebsite: https://www.oracle.com/javaone/\nStatus: closed (unverified)
+URL:https://reg.rf.oracle.com/flow/oracle/javaone27/cfpwelcome
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6092-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261031
+SUMMARY:CFP closes: ParisTestConf 2027
+DESCRIPTION:CFP: https://sessionize.com/paristestconf-2027\nWebsite: https://paristestconf.com/\nStatus: closed (unverified)
+URL:https://sessionize.com/paristestconf-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6093-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261201
+SUMMARY:CFP closes: Printemps Agile 2027
+DESCRIPTION:CFP: https://sessionize.com/printemps-agile-2027/\nWebsite: https://www.club-agile-normandie.fr/\nStatus: closed (unverified)
+URL:https://sessionize.com/printemps-agile-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6094-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270109
+SUMMARY:CFP closes: CypherCon 10 (2027) 2027
+DESCRIPTION:CFP: https://sessionize.com/CypherCon2027\nWebsite: https://cyphercon.com\nStatus: open (unverified)
+URL:https://sessionize.com/CypherCon2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6095-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270106
+SUMMARY:CFP closes: Agile Niort 2027
+DESCRIPTION:CFP: https://sessionize.com/agile-niort-2027\nWebsite: https://agileniort.fr/\nStatus: open (unverified)
+URL:https://sessionize.com/agile-niort-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6096-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270110
+SUMMARY:CFP closes: Web Day 2027
+DESCRIPTION:CFP: https://sessionize.com/web-day-2027/\nWebsite: https://www.webdayconf.it/\nStatus: open (unverified)
+URL:https://sessionize.com/web-day-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6097-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270131
+SUMMARY:CFP closes: West Michigan M365 Community Day 2027
+DESCRIPTION:CFP: https://sessionize.com/west-michigan-m365-community-day-2026-c/\nWebsite: https://sessionize.com/west-michigan-m365-community-day-2026-c/\nStatus: open (unverified)
+URL:https://sessionize.com/west-michigan-m365-community-day-2026-c/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6098-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270131
+SUMMARY:CFP closes: Security BSides Sofia 2027
+DESCRIPTION:CFP: https://sessionize.com/security-bsides-sofia-2027/\nWebsite: https://securitybsides.bg\nStatus: open (unverified)
+URL:https://sessionize.com/security-bsides-sofia-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6099-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261220
+SUMMARY:CFP closes: BSides San Diego 2027
+DESCRIPTION:CFP: https://sessionize.com/bsides-san-diego-2027/\nWebsite: https://www.bsidessd.org/\nStatus: closed (unverified)
+URL:https://sessionize.com/bsides-san-diego-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6100-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270131
+SUMMARY:CFP closes: BsidesSGF 2027
+DESCRIPTION:CFP: https://sessionize.com/sgf-bsides/\nWebsite: https://bsidessgf.com/\nStatus: open (unverified)
+URL:https://sessionize.com/sgf-bsides/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6101-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270103
+SUMMARY:CFP closes: POSETTE: An Event for Postgres 2027
+DESCRIPTION:CFP: https://sessionize.com/posette2027\nWebsite: https://posetteconf.com/2025/\nStatus: open (unverified)
+URL:https://sessionize.com/posette2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6102-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261129
+SUMMARY:CFP closes: HACK Conference 2027
+DESCRIPTION:CFP: https://sessionize.com/dothack2027_call-for-papers/\nWebsite: https://dothack.io/\nStatus: closed (unverified)
+URL:https://sessionize.com/dothack2027_call-for-papers/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6103-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270228
+SUMMARY:CFP closes: Optimized AI Conference 2027
+DESCRIPTION:CFP: https://sessionize.com/OAIConference-2027/\nWebsite: https://www.oaiconference.com/\nStatus: open (unverified)
+URL:https://sessionize.com/OAIConference-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6104-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270125
+SUMMARY:CFP closes: STC Squared Conference 2027
+DESCRIPTION:CFP: https://sessionize.com/stc-squared-conference-2027/\nWebsite: https://sgftechcouncil.com/squared\nStatus: open (unverified)
+URL:https://sessionize.com/stc-squared-conference-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6105-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261201
+SUMMARY:CFP closes: Voxxed Days Amsterdam 2027
+DESCRIPTION:CFP: https://amsterdam.voxxeddays.com/#speak\nWebsite: https://amsterdam.voxxeddays.com/\nStatus: closed (unverified)
+URL:https://amsterdam.voxxeddays.com/#speak
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6106-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261223
+SUMMARY:CFP closes: PlanetNix 2027
+DESCRIPTION:CFP: https://sessionize.com/planet-nix-2027/\nWebsite: https://planetnix.com\nStatus: closed (unverified)
+URL:https://sessionize.com/planet-nix-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6107-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270110
+SUMMARY:CFP closes: Salon Data & IA Lyon 2027
+DESCRIPTION:CFP: https://sessionize.com/salon-data-lyon-2027\nWebsite: https://salondata.fr\nStatus: open (unverified)
+URL:https://sessionize.com/salon-data-lyon-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6108-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261101
+SUMMARY:CFP closes: SCaLE 2027
+DESCRIPTION:CFP: https://www.socallinuxexpo.org/scale/24x/cfp\nWebsite: https://www.socallinuxexpo.org\nStatus: closed (unverified)
+URL:https://www.socallinuxexpo.org/scale/24x/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6109-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261101
+SUMMARY:CFP closes: Southern California Linux Expo - SCaLE 24x 2027
+DESCRIPTION:CFP: https://www.socallinuxexpo.org/scale/24x/cfp\nWebsite: https://www.socallinuxexpo.org/\nStatus: closed (unverified)
+URL:https://www.socallinuxexpo.org/scale/24x/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6110-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261215
+SUMMARY:CFP closes: SunSecCon 2027
+DESCRIPTION:CFP: https://www.sunseccon.org/2027/cfp\nWebsite: http://www.sunseccon.org\nStatus: closed (unverified)
+URL:https://www.sunseccon.org/2027/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6111-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261201
+SUMMARY:CFP closes: DevOpsDay LA 2027
+DESCRIPTION:CFP: http://devopsdays.org/events/2027-los-angeles/propose\nWebsite: https://devopsdays.org/events/2027-los-angeles\nStatus: closed (unverified)
+URL:http://devopsdays.org/events/2027-los-angeles/propose
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6112-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261101
+SUMMARY:CFP closes: DevOpsDays Los Angeles 2027
+DESCRIPTION:CFP: https://devopsdays.org/events/2027-los-angeles/propose\nWebsite: https://devopsdays.org/events/2024-los-angeles/welcome/\nStatus: closed (unverified)
+URL:https://devopsdays.org/events/2027-los-angeles/propose
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6113-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261220
+SUMMARY:CFP closes: BSidesSF 2027
+DESCRIPTION:CFP: https://pretalx.com/bsidessf-2027/cfp\nWebsite: https://bsidessf.org\nStatus: closed (unverified)
+URL:https://pretalx.com/bsidessf-2027/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6114-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261215
+SUMMARY:CFP closes: ChurConf 2027
+DESCRIPTION:CFP: https://docs.google.com/forms/d/e/1FAIpQLSf3h27blnyEaWfL9VgLUKcJw9_I3aPYJ283QtoNQWg733NqWw/viewform\nWebsite: https://churconf.com\nStatus: closed (unverified)
+URL:https://docs.google.com/forms/d/e/1FAIpQLSf3h27blnyEaWfL9VgLUKcJw9_I3aPYJ283QtoNQWg733NqWw/viewform
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6116-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270131
+SUMMARY:CFP closes: Data Saturday #93 Brisbane 2027
+DESCRIPTION:CFP: https://sessionize.com/data-saturday-93-brisbane-2027/\nWebsite: https://sessionize.com/data-saturday-93-brisbane-2027/\nStatus: open (unverified)
+URL:https://sessionize.com/data-saturday-93-brisbane-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6117-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270115
+SUMMARY:CFP closes: OWASP BASC 2027
+DESCRIPTION:CFP: https://sessionize.com/owasp-basc-2027/\nWebsite: https://basconf.org/\nStatus: open (unverified)
+URL:https://sessionize.com/owasp-basc-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6118-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261231
+SUMMARY:CFP closes: BSidesOK 2027
+DESCRIPTION:CFP: https://sessionize.com/bsidesok-2027/\nWebsite: https://bsidesok.com\nStatus: open (unverified)
+URL:https://sessionize.com/bsidesok-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6119-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20260922
+SUMMARY:CFP closes: dev/nexus 2027
+DESCRIPTION:CFP: https://sessionize.com/devnexus-2027/\nWebsite: https://devnexus.com\nStatus: closed (unverified)
+URL:https://sessionize.com/devnexus-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6120-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20260831
+SUMMARY:CFP closes: PowerShell Summit 2027
+DESCRIPTION:CFP: https://sessionize.com/pshsummit27\nWebsite: https://PowerShellSummit.org\nStatus: closed (unverified)
+URL:https://sessionize.com/pshsummit27
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6121-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261023
+SUMMARY:CFP closes: Adaptive Organizations meet Architecture 2027
+DESCRIPTION:CFP: https://sessionize.com/aoma-2027\nWebsite: https://agile-meets-architecture.com/\nStatus: closed (unverified)
+URL:https://sessionize.com/aoma-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6122-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261101
+SUMMARY:CFP closes: Apac Microsoft Fabric + Microsoft SQL Community Conference 2027
+DESCRIPTION:CFP: https://sessionize.com/workshops-apac-microsoft-fabric-sql-conf/\nWebsite: https://fabricsqlconf.com/\nStatus: closed (unverified)
+URL:https://sessionize.com/workshops-apac-microsoft-fabric-sql-conf/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6123-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270131
+SUMMARY:CFP closes: ISPE Nordic Quality Summit 2027
+DESCRIPTION:CFP: https://sessionize.com/ispe-nordic-quality-summit-2027/\nWebsite: https://ispe.org/conferences/ispe-nordic-affiliate-quality-summit-and-workshop-2027\nStatus: open (unverified)
+URL:https://sessionize.com/ispe-nordic-quality-summit-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6124-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261231
+SUMMARY:CFP closes: BSides Prague 2027
+DESCRIPTION:CFP: https://cfp.bsidesprg.cz/2027/cfp\nWebsite: https://www.bsidesprg.cz\nStatus: open (unverified)
+URL:https://cfp.bsidesprg.cz/2027/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6125-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261231
+SUMMARY:CFP closes: BSides Prague Czechia 2027
+DESCRIPTION:CFP: https://cfp.bsidesprg.cz/2027/submit/\nWebsite: https://bsidesprg.cz\nStatus: open (unverified)
+URL:https://cfp.bsidesprg.cz/2027/submit/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6126-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270110
+SUMMARY:CFP closes: Devoxx France 2027
+DESCRIPTION:CFP: https://www.devoxx.fr/presenter\nWebsite: https://www.devoxx.fr/\nStatus: open (unverified)
+URL:https://www.devoxx.fr/presenter
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6127-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:CFP closes: ATLSECCON 2027
+DESCRIPTION:CFP: https://sessionize.com/atlseccon-2027/\nWebsite: https://www.atlseccon.com\nStatus: open (unverified)
+URL:https://sessionize.com/atlseccon-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6128-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270311
+SUMMARY:CFP closes: Conf42 Infrastructure as Code 2027
+DESCRIPTION:CFP: https://cfp.ninja/e/conf42-iac-2027\nWebsite: https://www.conf42.com/iac2027\nStatus: open (unverified)
+URL:https://cfp.ninja/e/conf42-iac-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6129-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261024
+SUMMARY:CFP closes: KEYCLOAK DevDay 2027
+DESCRIPTION:CFP: https://sessionize.com/keycloak-devday-2027/\nWebsite: https://keycloak-day.dev\nStatus: closed (unverified)
+URL:https://sessionize.com/keycloak-devday-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6130-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261030
+SUMMARY:CFP closes: RPLL 2027
+DESCRIPTION:CFP: https://pretalx.com/rpll-2027/cfp\nWebsite: https://www.rpll.fr/\nStatus: closed (unverified)
+URL:https://pretalx.com/rpll-2027/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6131-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261031
+SUMMARY:CFP closes: Swiss Testing Day 2027
+DESCRIPTION:CFP: https://sessionize.com/swiss-testing-day-2027/\nWebsite: https://swisstestingday.ch\nStatus: closed (unverified)
+URL:https://sessionize.com/swiss-testing-day-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6132-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270131
+SUMMARY:CFP closes: BSides Groningen 2027
+DESCRIPTION:CFP: https://sessionize.com/bsides-groningen-2027/\nWebsite: https://bsidesgrunn.org\nStatus: open (unverified)
+URL:https://sessionize.com/bsides-groningen-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6133-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270103
+SUMMARY:CFP closes: BSides OT UK 2027
+DESCRIPTION:CFP: https://pretalx.com/bsides-ot-uk-2027/cfp\nWebsite: https://bsidesot.uk/\nStatus: open (unverified)
+URL:https://pretalx.com/bsides-ot-uk-2027/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6134-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270227
+SUMMARY:CFP closes: Global Azure CollabDays 2027
+DESCRIPTION:CFP: https://sessionize.com/global-azure-collabdays/\nWebsite: https://veneto.globalazure.it\nStatus: open (unverified)
+URL:https://sessionize.com/global-azure-collabdays/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6136-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261218
+SUMMARY:CFP closes: DEVJVM Barranquilla Colombia 2027
+DESCRIPTION:CFP: https://sessionize.com/devjvm-2027\nWebsite: https://devjvm.com\nStatus: closed (unverified)
+URL:https://sessionize.com/devjvm-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6137-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270131
+SUMMARY:CFP closes: Global Azure 2027
+DESCRIPTION:CFP: https://sessionize.com/global-azure-portugal-2027/\nWebsite: https://globalazure.es\nStatus: open (unverified)
+URL:https://sessionize.com/global-azure-portugal-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6138-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270130
+SUMMARY:CFP closes: Melbourne Data Saturday 2027
+DESCRIPTION:CFP: https://sessionize.com/melbourne-data-saturday-2027/\nWebsite: https://datasaturdays.com/Dashboard\nStatus: open (unverified)
+URL:https://sessionize.com/melbourne-data-saturday-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6139-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270115
+SUMMARY:CFP closes: PGDay Boston 2027
+DESCRIPTION:CFP: https://2027.pgdayboston.org/call-for-papers/\nWebsite: https://2027.pgdayboston.org/\nStatus: open (unverified)
+URL:https://2027.pgdayboston.org/call-for-papers/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6141-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261130
+SUMMARY:CFP closes: dxday AI Edition 2027
+DESCRIPTION:CFP: https://sessionize.com/dxday-2027-AI-edition/\nWebsite: https://dxday.it\nStatus: closed (unverified)
+URL:https://sessionize.com/dxday-2027-AI-edition/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6142-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270117
+SUMMARY:CFP closes: HPSF Conference 2027
+DESCRIPTION:CFP: https://sessionize.com/hpsf-conference-2027/\nWebsite: https://events.linuxfoundation.org/hpsf-conference/\nStatus: open (unverified)
+URL:https://sessionize.com/hpsf-conference-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6143-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261119
+SUMMARY:CFP closes: SREcon27 Americas 2027
+DESCRIPTION:CFP: https://www.usenix.org/conference/srecon27americas/call-for-participation\nWebsite: https://www.usenix.org/conference/srecon27americas\nStatus: closed (unverified)
+URL:https://www.usenix.org/conference/srecon27americas/call-for-participation
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6144-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261107
+SUMMARY:CFP closes: Analytics and Data Summit 2027
+DESCRIPTION:CFP: https://sessionize.com/analytics-and-data-summit-2027\nWebsite: http://andouc.org\nStatus: closed (unverified)
+URL:https://sessionize.com/analytics-and-data-summit-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6147-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261206
+SUMMARY:CFP closes: Open Community Experience 2027
+DESCRIPTION:CFP: https://ocxconf.org/call-for-proposals/\nWebsite: https://www.ocxconf.org\nStatus: closed (unverified)
+URL:https://ocxconf.org/call-for-proposals/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6148-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270111
+SUMMARY:CFP closes: PGConf.DE 2027
+DESCRIPTION:CFP: https://2027.pgconf.de/call-for-papers/\nWebsite: https://2027.pgconf.de/\nStatus: open (unverified)
+URL:https://2027.pgconf.de/call-for-papers/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6149-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270115
+SUMMARY:CFP closes: Southwest Food Security and Technology Summit 2027
+DESCRIPTION:CFP: https://sessionize.com/southwest-food-security-and-technology-s/\nWebsite: https://swnomsec.org\nStatus: open (unverified)
+URL:https://sessionize.com/southwest-food-security-and-technology-s/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6150-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261101
+SUMMARY:CFP closes: Transform Together 2027
+DESCRIPTION:CFP: https://sessionize.com/transform-together-2027/\nWebsite: https://events.summit-community.de/event/transform-together/\nStatus: closed (unverified)
+URL:https://sessionize.com/transform-together-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6151-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261127
+SUMMARY:CFP closes: TrustSecAI 2027
+DESCRIPTION:CFP: https://rayentech.github.io/TrustSecAI2027/\nWebsite: https://cs-conferences.acadiau.ca/ant-27/\nStatus: closed (unverified)
+URL:https://rayentech.github.io/TrustSecAI2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6152-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270111
+SUMMARY:CFP closes: Twilio SIGNAL 2027
+DESCRIPTION:CFP: https://appv2.sessionboard.com/submit/signal-san-francisco-2027/7d7d972d-4dbf-4f09-977f-1011600a0443\nWebsite: https://signal.twilio.com/signal27/cfp\nStatus: open (unverified)
+URL:https://appv2.sessionboard.com/submit/signal-san-francisco-2027/7d7d972d-4dbf-4f09-977f-1011600a0443
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6154-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261231
+SUMMARY:CFP closes: DevOpsDays Zurich 2027
+DESCRIPTION:CFP: https://sessionize.com/devopsdays-zurich-2027/\nWebsite: https://devopsdays.org/events/2024-zurich/welcome/\nStatus: open (unverified)
+URL:https://sessionize.com/devopsdays-zurich-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6155-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261031
+SUMMARY:CFP closes: MODERN ENDPOINT MANAGEMENT EMEA SUMMIT 2027
+DESCRIPTION:CFP: https://sessionize.com/memsummit2027\nWebsite: http://endpointsummit.com\nStatus: closed (unverified)
+URL:https://sessionize.com/memsummit2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6156-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270214
+SUMMARY:CFP closes: Span Cyber Security Arena 2027
+DESCRIPTION:CFP: https://sessionize.com/span-cyber-security-arena-2027/\nWebsite: https://spanarena.eu\nStatus: open (unverified)
+URL:https://sessionize.com/span-cyber-security-arena-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6157-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270112
+SUMMARY:CFP closes: AI Coding Summit Asia 2027
+DESCRIPTION:CFP: https://gitnation.com/events/ai-coding-summit-singapore-2027/cfp\nWebsite: https://aicodingsummit.com/asia\nStatus: open (unverified)
+URL:https://gitnation.com/events/ai-coding-summit-singapore-2027/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6158-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261130
+SUMMARY:CFP closes: Devoxx Greece 2027
+DESCRIPTION:CFP: https://dvgr27.cfp.dev/\nWebsite: https://devoxx.gr/\nStatus: closed (unverified)
+URL:https://dvgr27.cfp.dev/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6159-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261015
+SUMMARY:CFP closes: GENAIX: Global Generative & Agentic AI Summit 2027
+DESCRIPTION:CFP: https://www.cfp.net\nWebsite: https://genaixworld.com\nStatus: closed (unverified)
+URL:https://www.cfp.net
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6160-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270124
+SUMMARY:CFP closes: Nerdearla Chile 2027
+DESCRIPTION:CFP: https://sessionize.com/n27cl\nWebsite: https://nerdear.la\nStatus: open (unverified)
+URL:https://sessionize.com/n27cl
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6161-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261219
+SUMMARY:CFP closes: NODES AI Online 2027
+DESCRIPTION:CFP: https://neo4j.com/nodes-ai/\nWebsite: https://neo4j.com/nodes-ai/\nStatus: closed (unverified)
+URL:https://neo4j.com/nodes-ai/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6162-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270318
+SUMMARY:CFP closes: PLATFORMday San Francisco 2027 Q2 2027
+DESCRIPTION:CFP: https://cfp.ninja/e/platformday-2027-san-francisco-q2\nWebsite: https://platformday.com/2027-san-francisco-q2/\nStatus: open (unverified)
+URL:https://cfp.ninja/e/platformday-2027-san-francisco-q2
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6163-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270104
+SUMMARY:CFP closes: React Summit Asia 2027
+DESCRIPTION:CFP: https://gitnation.com/events/react-summit-asia/cfp\nWebsite: https://reactsummit.asia/\nStatus: open (unverified)
+URL:https://gitnation.com/events/react-summit-asia/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6164-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261201
+SUMMARY:CFP closes: SeaQL 2027
+DESCRIPTION:CFP: https://sessionize.com/seaql-2027/\nWebsite: https://seaql.nl\nStatus: closed (unverified)
+URL:https://sessionize.com/seaql-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6165-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261220
+SUMMARY:CFP closes: SUGCON Europe 2027
+DESCRIPTION:CFP: https://sessionize.com/sugcon-europe-2027\nWebsite: https://europe.sugcon.events\nStatus: closed (unverified)
+URL:https://sessionize.com/sugcon-europe-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6166-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261031
+SUMMARY:CFP closes: Digital Crafts Day 2027
+DESCRIPTION:CFP: https://sessionize.com/digital-crafts-day-2027/\nWebsite: https://dc-nordoberpfalz.de/DigitalCraftsDay/2025\nStatus: closed (unverified)
+URL:https://sessionize.com/digital-crafts-day-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6167-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270117
+SUMMARY:CFP closes: PyCon CZ 2027
+DESCRIPTION:CFP: https://cz.pycon.org/2027/cfp/\nWebsite: https://cz.pycon.org/2027/\nStatus: open (unverified)
+URL:https://cz.pycon.org/2027/cfp/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6168-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:CFP closes: PyTexas 2027
+DESCRIPTION:CFP: https://pretalx.com/pytexas-2027/cfp\nWebsite: https://www.pytexas.org/2026/\nStatus: closed (unverified)
+URL:https://pretalx.com/pytexas-2027/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6169-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270319
+SUMMARY:CFP closes: SREday San Francisco 2027 Q2 2027
+DESCRIPTION:CFP: https://cfp.ninja/e/sreday-2027-san-francisco-q2\nWebsite: https://sreday.com/2027-san-francisco-q2/\nStatus: open (unverified)
+URL:https://cfp.ninja/e/sreday-2027-san-francisco-q2
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6170-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:CFP closes: Directions North America 2027
+DESCRIPTION:CFP: https://sessionize.com/directions-north-america-2027/\nWebsite: https://directionsna.com/\nStatus: open (unverified)
+URL:https://sessionize.com/directions-north-america-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6171-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261031
+SUMMARY:CFP closes: Java Day Istanbul 2027
+DESCRIPTION:CFP: https://bilgi711.wixforms.com/f/7479128754174821378\nWebsite: https://www.javaday.istanbul/\nStatus: closed (unverified)
+URL:https://bilgi711.wixforms.com/f/7479128754174821378
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6172-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270228
+SUMMARY:CFP closes: Orlando Code Camp 2027
+DESCRIPTION:CFP: https://sessionize.com/orlando-code-camp-2027\nWebsite: https://orlandocodecamp.com/\nStatus: open (unverified)
+URL:https://sessionize.com/orlando-code-camp-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6174-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261218
+SUMMARY:CFP closes: Arc of AI 2027
+DESCRIPTION:CFP: https://www.arcofai.com/cfp\nWebsite: https://www.arcofai.com/\nStatus: closed (unverified)
+URL:https://www.arcofai.com/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6175-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270215
+SUMMARY:CFP closes: foss-north 2027
+DESCRIPTION:CFP: https://foss-north.se/events/2027/callforpapers/\nWebsite: https://foss-north.se/2025/\nStatus: open (unverified)
+URL:https://foss-north.se/events/2027/callforpapers/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6176-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270119
+SUMMARY:CFP closes: devopsdays Atlanta 2027
+DESCRIPTION:CFP: https://talks.devopsdays.org/devopsdays-atlanta-2027/cfp\nWebsite: https://www.devopsdays.org/atlanta\nStatus: open (unverified)
+URL:https://talks.devopsdays.org/devopsdays-atlanta-2027/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6177-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261220
+SUMMARY:CFP closes: PyCon DE 2027
+DESCRIPTION:CFP: https://pretalx.com/pyconde-2027/cfp\nWebsite: https://2027.pycon.de\nStatus: closed (unverified)
+URL:https://pretalx.com/pyconde-2027/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6179-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261231
+SUMMARY:CFP closes: CityAI by CityJS Conference 2027
+DESCRIPTION:CFP: https://sessionize.com/cityai2027/\nWebsite: https://london.cityaiconf.org\nStatus: open (unverified)
+URL:https://sessionize.com/cityai2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6180-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270115
+SUMMARY:CFP closes: CityJS 2027
+DESCRIPTION:CFP: https://sessionize.com/cityai2027/\nWebsite: https://london.cityjsconf.org\nStatus: open (unverified)
+URL:https://sessionize.com/cityai2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6181-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270331
+SUMMARY:CFP closes: Genesys AI 2027
+DESCRIPTION:CFP: https://sessionize.com/genesys-ai/\nWebsite: https://luma.com/uuand2iz\nStatus: open (unverified)
+URL:https://sessionize.com/genesys-ai/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6183-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261127
+SUMMARY:CFP closes: KotlinConf 2027
+DESCRIPTION:CFP: https://sessionize.com/kotlinconf-2027\nWebsite: https://kotlinconf.com\nStatus: closed (unverified)
+URL:https://sessionize.com/kotlinconf-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6184-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270131
+SUMMARY:CFP closes: Postgres Conference 2027
+DESCRIPTION:CFP: https://postgresconf.org/conferences/2027/program/proposals/new\nWebsite: https://postgresconf.org/conferences/2024\nStatus: open (unverified)
+URL:https://postgresconf.org/conferences/2027/program/proposals/new
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6186-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270325
+SUMMARY:CFP closes: Conf42 Tokenomics 2027
+DESCRIPTION:CFP: https://cfp.ninja/e/conf42-tokenomics-2027\nWebsite: https://www.conf42.com/tokenomics2027\nStatus: open (unverified)
+URL:https://cfp.ninja/e/conf42-tokenomics-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6187-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270317
+SUMMARY:CFP closes: ELC Conference 2027
+DESCRIPTION:CFP: https://www.elc-conference.io/cfp/\nWebsite: https://www.elc-conference.io/\nStatus: open (unverified)
+URL:https://www.elc-conference.io/cfp/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6188-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261215
+SUMMARY:CFP closes: ElixirConf EU 2027
+DESCRIPTION:CFP: https://sessionize.com/elixirconf-eu-2027/\nWebsite: https://www.elixirconf.eu/\nStatus: closed (unverified)
+URL:https://sessionize.com/elixirconf-eu-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6189-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270228
+SUMMARY:CFP closes: Gophercamp Czechia 2027
+DESCRIPTION:CFP: https://sessionize.com/gophercamp27/\nWebsite: https://gophercamp.cz/\nStatus: open (unverified)
+URL:https://sessionize.com/gophercamp27/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6190-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270123
+SUMMARY:CFP closes: MiXiT 2027
+DESCRIPTION:CFP: https://sessionize.com/mixit-2027\nWebsite: https://mixitconf.org/fr/\nStatus: open (unverified)
+URL:https://sessionize.com/mixit-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6191-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261231
+SUMMARY:CFP closes: Women in Tech Conference 2027
+DESCRIPTION:CFP: https://sessionize.com/women-in-tech-malaga-conference-2027/\nWebsite: https://womenintechmalaga.com/\nStatus: open (unverified)
+URL:https://sessionize.com/women-in-tech-malaga-conference-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6192-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270131
+SUMMARY:CFP closes: BSidesCharm 2027
+DESCRIPTION:CFP: https://pretalx.com/bsidescharm2027/submit/\nWebsite: https://bsidescharm.org/\nStatus: open (unverified)
+URL:https://pretalx.com/bsidescharm2027/submit/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6193-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270131
+SUMMARY:CFP closes: KCD Texas 2027
+DESCRIPTION:CFP: https://kcdtexas.org/2027/cfp/\nWebsite: https://community.cncf.io/events/details/cncf-kcd-texas-presents-kcd-texas-2024/\nStatus: open (unverified)
+URL:https://kcdtexas.org/2027/cfp/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6194-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270115
+SUMMARY:CFP closes: LinuxFest Northwest 2027
+DESCRIPTION:CFP: https://sessionize.com/linuxfest-northwest-2027/\nWebsite: https://www.linuxfestnorthwest.org/\nStatus: open (unverified)
+URL:https://sessionize.com/linuxfest-northwest-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6195-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270131
+SUMMARY:CFP closes: BSidesCharm2027 2027
+DESCRIPTION:CFP: https://pretalx.com/bsidescharm2027/cfp\nWebsite: https://bsidescharm.org/\nStatus: open (unverified)
+URL:https://pretalx.com/bsidescharm2027/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6196-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20260906
+SUMMARY:CFP closes: STAREAST 2027
+DESCRIPTION:CFP: https://stareast.techwell.com/speak-stareast\nWebsite: https://stareast.techwell.com\nStatus: closed (unverified)
+URL:https://stareast.techwell.com/speak-stareast
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6197-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261030
+SUMMARY:CFP closes: JCON EUROPE 2027
+DESCRIPTION:CFP: https://sessionize.com/jcon-europe-2027\nWebsite: https://2024.europe.jcon.one/\nStatus: closed (unverified)
+URL:https://sessionize.com/jcon-europe-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6198-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261130
+SUMMARY:CFP closes: TokioConf 2027
+DESCRIPTION:CFP: https://sessionize.com/tokioconf-2027/\nWebsite: https://www.tokioconf.com\nStatus: closed (unverified)
+URL:https://sessionize.com/tokioconf-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6199-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:CFP closes: DevOpsDays Raleigh 2027
+DESCRIPTION:CFP: https://devopsdays.org/events/2027-raleigh/propose/\nWebsite: https://devopsdays.org/events/2024-raleigh\nStatus: open (unverified)
+URL:https://devopsdays.org/events/2027-raleigh/propose/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6201-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20260930
+SUMMARY:CFP closes: Great International Developer Summit (GIDS) 2027
+DESCRIPTION:CFP: https://developersummit.com/cfp\nWebsite: https://developersummit.com/\nStatus: closed (unverified)
+URL:https://developersummit.com/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6203-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261031
+SUMMARY:CFP closes: php tek 2027
+DESCRIPTION:CFP: https://cfp.phptek.io\nWebsite: https://tek.phparch.com\nStatus: closed (unverified)
+URL:https://cfp.phptek.io
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6204-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261130
+SUMMARY:CFP closes: Public IT 2027
+DESCRIPTION:CFP: https://pretalx.com/publicit27/cfp\nWebsite: https://public-it.de/\nStatus: closed (unverified)
+URL:https://pretalx.com/publicit27/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6205-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270118
+SUMMARY:CFP closes: AGNTCon + MCPCon 2027
+DESCRIPTION:CFP: https://sessionize.com/agntcon-mcpcon-north-america-2027/\nWebsite: https://events.linuxfoundation.org/agntcon-mcpcon-north-america/\nStatus: open (unverified)
+URL:https://sessionize.com/agntcon-mcpcon-north-america-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6206-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270113
+SUMMARY:CFP closes: PyCon Lithuania 2027
+DESCRIPTION:CFP: https://pycon.lt/2027/cfp\nWebsite: https://pycon.lt/2024\nStatus: open (unverified)
+URL:https://pycon.lt/2027/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6207-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270205
+SUMMARY:CFP closes: Spring I/O 2027
+DESCRIPTION:CFP: https://sessionize.com/spring-io-2027/\nWebsite: https://2024.springio.net/\nStatus: open (unverified)
+URL:https://sessionize.com/spring-io-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6208-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270114
+SUMMARY:CFP closes: East of England Summit 2027
+DESCRIPTION:CFP: https://sessionize.com/east-of-england-summit-2027/\nWebsite: https://www.eoes.co.uk\nStatus: open (unverified)
+URL:https://sessionize.com/east-of-england-summit-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6209-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270115
+SUMMARY:CFP closes: MinuteCon 2027
+DESCRIPTION:CFP: https://sessionize.com/minutecon\nWebsite: https://minutecon.org/\nStatus: open (unverified)
+URL:https://sessionize.com/minutecon
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6210-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270118
+SUMMARY:CFP closes: Mobile Makers 2027
+DESCRIPTION:CFP: https://mobilemakers.fr/cfp\nWebsite: https://mobilemakers.fr/\nStatus: open (unverified)
+URL:https://mobilemakers.fr/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6211-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270331
+SUMMARY:CFP closes: Boise Code Camp 2027
+DESCRIPTION:CFP: https://sessionize.com/bcc2027/\nWebsite: https://www.boisecodecamp.com\nStatus: open (unverified)
+URL:https://sessionize.com/bcc2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6212-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270118
+SUMMARY:CFP closes: Write the Docs Portland 2027
+DESCRIPTION:CFP: https://pretalx.com/wtd-portland-2027/cfp\nWebsite: https://www.writethedocs.org/conf/portland/2027\nStatus: open (unverified)
+URL:https://pretalx.com/wtd-portland-2027/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6213-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261205
+SUMMARY:CFP closes: M365 Summit 2027
+DESCRIPTION:CFP: https://sessionize.com/m365-summit-03-05-april-2027/\nWebsite: https://www.m365-summits.de/event/m365-summit-03-05-mai-2027\nStatus: closed (unverified)
+URL:https://sessionize.com/m365-summit-03-05-april-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6214-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270217
+SUMMARY:CFP closes: Innovate QA 2027
+DESCRIPTION:CFP: https://sessionize.com/innovate-qa-2027/\nWebsite: https://innovateqaevents.com\nStatus: open (unverified)
+URL:https://sessionize.com/innovate-qa-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6215-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270219
+SUMMARY:CFP closes: Tech Tactics in Education Spring 2027
+DESCRIPTION:CFP: https://sessionize.com/tech-tactics-in-education-spring-2027\nWebsite: https://techtacticsineducation.com/\nStatus: open (unverified)
+URL:https://sessionize.com/tech-tactics-in-education-spring-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6217-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270205
+SUMMARY:CFP closes: PIVOTcon 2027
+DESCRIPTION:CFP: https://pretalx.com/pivotcon27/cfp\nWebsite: https://pivotcon.org/\nStatus: open (unverified)
+URL:https://pretalx.com/pivotcon27/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6219-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270118
+SUMMARY:CFP closes: Women in Data Science Puget Sound 2027 Conference 2027
+DESCRIPTION:CFP: https://pretalx.com/widsps2027/cfp\nWebsite: https://widspugetsound.org/\nStatus: open (unverified)
+URL:https://pretalx.com/widsps2027/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6220-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270228
+SUMMARY:CFP closes: BSides Porto 2027
+DESCRIPTION:CFP: https://sessionize.com/bsides-porto-2027/\nWebsite: https://bsidesporto.org\nStatus: open (unverified)
+URL:https://sessionize.com/bsides-porto-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6221-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270205
+SUMMARY:CFP closes: BSidesSLC 2027
+DESCRIPTION:CFP: https://sessionize.com/bsidesslc-2027/\nWebsite: https://www.bsidesslc.org/\nStatus: open (unverified)
+URL:https://sessionize.com/bsidesslc-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6222-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270403
+SUMMARY:CFP closes: SecretCon 2027
+DESCRIPTION:CFP: https://sessionize.com/secretcon-5-2027/\nWebsite: https://secretcon.com\nStatus: open (unverified)
+URL:https://sessionize.com/secretcon-5-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6223-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261130
+SUMMARY:CFP closes: Connect+ 2027
+DESCRIPTION:CFP: https://sessionize.com/connect-2027/\nWebsite: https://www.paycor.com/connectplus\nStatus: closed (unverified)
+URL:https://sessionize.com/connect-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6226-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261231
+SUMMARY:CFP closes: SQLDay 2027
+DESCRIPTION:CFP: https://sqlday.pl/en/\nWebsite: https://sqlday.pl\nStatus: open (unverified)
+URL:https://sqlday.pl/en/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6227-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270321
+SUMMARY:CFP closes: AGL All Member Meeting 2027
+DESCRIPTION:CFP: https://sessionize.com/agl-all-member-meeting-japan-2027/\nWebsite: https://sessionize.com/agl-all-member-meeting-japan-2027/\nStatus: open (unverified)
+URL:https://sessionize.com/agl-all-member-meeting-japan-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6229-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20260930
+SUMMARY:CFP closes: EuroSTAR Conference 2027
+DESCRIPTION:CFP: https://conference.eurostarsoftwaretesting.com/call-for-submissions\nWebsite: https://conference.eurostarsoftwaretesting.com\nStatus: closed (unverified)
+URL:https://conference.eurostarsoftwaretesting.com/call-for-submissions
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6230-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270305
+SUMMARY:CFP closes: Percona Live Bay Area 2027
+DESCRIPTION:CFP: https://sessionize.com/percona-live-BayArea-2027/\nWebsite: http://perconalive.com/\nStatus: open (unverified)
+URL:https://sessionize.com/percona-live-BayArea-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6231-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270112
+SUMMARY:CFP closes: PGConf.dev 2027
+DESCRIPTION:CFP: https://www.pgevents.ca/events/pgconfdev2027/callforpapers/new/\nWebsite: https://2024.pgconf.dev\nStatus: open (unverified)
+URL:https://www.pgevents.ca/events/pgconfdev2027/callforpapers/new/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6232-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261130
+SUMMARY:CFP closes: UXLx: User Experience Lisbon 2027
+DESCRIPTION:CFP: https://forms.gle/ENdFQCoPAPskrpFG8\nWebsite: https://ux-lx.com\nStatus: closed (unverified)
+URL:https://forms.gle/ENdFQCoPAPskrpFG8
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6233-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270117
+SUMMARY:CFP closes: Codemotion Madrid 2027
+DESCRIPTION:CFP: https://sessionize.com/codemotion-madrid-2027/\nWebsite: https://conferences.codemotion.com/madrid2024/\nStatus: open (unverified)
+URL:https://sessionize.com/codemotion-madrid-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6234-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270110
+SUMMARY:CFP closes: Open Nexus China Featuring: AGNTSummit + KubeCon + CloudNativeCon + PyTorch Conference 2027
+DESCRIPTION:CFP: https://sessionize.com/open-nexus-china-2027/\nWebsite: https://www.lfopensource.cn/open-nexus-china/\nStatus: open (unverified)
+URL:https://sessionize.com/open-nexus-china-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6236-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270415
+SUMMARY:CFP closes: Conf42 Agent DLC 2027
+DESCRIPTION:CFP: https://cfp.ninja/e/conf42-agentdlc-2027\nWebsite: https://www.conf42.com/agentdlc2027\nStatus: open (unverified)
+URL:https://cfp.ninja/e/conf42-agentdlc-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6237-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261220
+SUMMARY:CFP closes: DataGrillen 2027
+DESCRIPTION:CFP: https://sessionize.com/datagrillen-2027/\nWebsite: https://datagrillen.com\nStatus: closed (unverified)
+URL:https://sessionize.com/datagrillen-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6238-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270129
+SUMMARY:CFP closes: GeeCON 2027
+DESCRIPTION:CFP: https://cfp.geecon.org/\nWebsite: https://2025.geecon.org\nStatus: open (unverified)
+URL:https://cfp.geecon.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6239-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270208
+SUMMARY:CFP closes: Open Data Hub Day 2027
+DESCRIPTION:CFP: https://pretalx.com/open-data-hub-day-2027/cfp\nWebsite: https://opendatahub.com/events/day27/\nStatus: open (unverified)
+URL:https://pretalx.com/open-data-hub-day-2027/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6240-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261213
+SUMMARY:CFP closes: phpday 2027
+DESCRIPTION:CFP: https://sessionize.com/phpday-2027\nWebsite: https://2024.phpday.it\nStatus: closed (unverified)
+URL:https://sessionize.com/phpday-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6241-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270415
+SUMMARY:CFP closes: PLATFORMday London 2027 Q2 2027
+DESCRIPTION:CFP: https://cfp.ninja/e/platformday-2027-london-q2\nWebsite: https://platformday.com/2027-london-q2/\nStatus: open (unverified)
+URL:https://cfp.ninja/e/platformday-2027-london-q2
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6242-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270331
+SUMMARY:CFP closes: Day of Data 2027
+DESCRIPTION:CFP: https://sessionize.com/day-of-data-jacksonville-2027/\nWebsite: https://dayofdata.org/jax\nStatus: open (unverified)
+URL:https://sessionize.com/day-of-data-jacksonville-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6245-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270125
+SUMMARY:CFP closes: Les Rencontres du PMI 2027
+DESCRIPTION:CFP: https://sessionize.com/les-rencontres-du-pmi-2027/\nWebsite: https://lesrencontresdupmi.com/\nStatus: open (unverified)
+URL:https://sessionize.com/les-rencontres-du-pmi-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6247-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270131
+SUMMARY:CFP closes: Replay 2027
+DESCRIPTION:CFP: https://sessionize.com/replay-2027/\nWebsite: https://temporal.io/replay\nStatus: open (unverified)
+URL:https://sessionize.com/replay-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6248-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261130
+SUMMARY:CFP closes: BA & Beyond Europe Luxembourg 2027
+DESCRIPTION:CFP: https://sessionize.com/ba-beyond-27/\nWebsite: https://ba-beyond.eu\nStatus: closed (unverified)
+URL:https://sessionize.com/ba-beyond-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6249-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261130
+SUMMARY:CFP closes: BA & Beyond Europe Utrecht 2027
+DESCRIPTION:CFP: https://sessionize.com/ba-beyond-27/\nWebsite: https://ba-beyond.eu\nStatus: closed (unverified)
+URL:https://sessionize.com/ba-beyond-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6250-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270205
+SUMMARY:CFP closes: Devopsdays Baltimore 2027
+DESCRIPTION:CFP: https://talks.devopsdays.org/devopsdays-baltimore-2027/cfp\nWebsite: https://devopsdays.org/events/2024-baltimore/welcome\nStatus: open (unverified)
+URL:https://talks.devopsdays.org/devopsdays-baltimore-2027/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6251-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261130
+SUMMARY:CFP closes: Experts Live UK 2027
+DESCRIPTION:CFP: https://sessionize.com/experts-live-uk-2027-in-london/\nWebsite: https://expertslive.co.uk\nStatus: closed (unverified)
+URL:https://sessionize.com/experts-live-uk-2027-in-london/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6253-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270124
+SUMMARY:CFP closes: Platmosphere 2027
+DESCRIPTION:CFP: https://sessionize.com/platmosphere-chapter-2027-beyond-the-loop/\nWebsite: https://platmosphere.com\nStatus: open (unverified)
+URL:https://sessionize.com/platmosphere-chapter-2027-beyond-the-loop/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6254-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270131
+SUMMARY:CFP closes: Data Point Prague Czechia 2027
+DESCRIPTION:CFP: https://sessionize.com/data-point-prague-2027/\nWebsite: https://datapointprague.com\nStatus: open (unverified)
+URL:https://sessionize.com/data-point-prague-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6255-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270215
+SUMMARY:CFP closes: jPrime 2027
+DESCRIPTION:CFP: https://jprime.io/cfp\nWebsite: https://jprime.io/\nStatus: open (unverified)
+URL:https://jprime.io/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6256-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270129
+SUMMARY:CFP closes: AASHE Canada Forum 2027
+DESCRIPTION:CFP: https://sessionize.com/aashe-canada-forum-2027/\nWebsite: https://www.aashe.org/canada-forum\nStatus: open (unverified)
+URL:https://sessionize.com/aashe-canada-forum-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6257-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270301
+SUMMARY:CFP closes: AI Coding Summit 2027
+DESCRIPTION:CFP: https://gitnation.com/events/ai-coding-summit-amsterdam-2027/cfp\nWebsite: https://aicodingsummit.com\nStatus: open (unverified)
+URL:https://gitnation.com/events/ai-coding-summit-amsterdam-2027/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6258-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261130
+SUMMARY:CFP closes: BA & Beyond Europe Budapest 2027
+DESCRIPTION:CFP: https://sessionize.com/ba-beyond-27/\nWebsite: https://ba-beyond.eu\nStatus: closed (unverified)
+URL:https://sessionize.com/ba-beyond-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6259-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270131
+SUMMARY:CFP closes: DevOpsDays Nashville 2027
+DESCRIPTION:CFP: https://sessionize.com/devopsdays-nashville-2027/\nWebsite: https://devopsdays.org/events/2024-nashville/welcome/\nStatus: open (unverified)
+URL:https://sessionize.com/devopsdays-nashville-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6262-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270520
+SUMMARY:CFP closes: Milan0day 2027
+DESCRIPTION:CFP: https://sessionize.com/milan0day-27/\nWebsite: https://k1nd4sus.it/events/milan0day2026\nStatus: open (unverified)
+URL:https://sessionize.com/milan0day-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6264-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270320
+SUMMARY:CFP closes: Tech Lead Conference 2027
+DESCRIPTION:CFP: https://gitnation.com/events/techlead-conf-amsterdam-2027-adopting-ai-in-orgs/cfp\nWebsite: https://techleadconf.com/\nStatus: open (unverified)
+URL:https://gitnation.com/events/techlead-conf-amsterdam-2027-adopting-ai-in-orgs/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6265-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270108
+SUMMARY:CFP closes: Workplace Ninjas 2027
+DESCRIPTION:CFP: https://sessionize.com/workplace-ninjas-norway-2027/\nWebsite: https://wpninjas.no\nStatus: open (unverified)
+URL:https://sessionize.com/workplace-ninjas-norway-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6266-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261130
+SUMMARY:CFP closes: BA & Beyond Europe Cluj-Napoca 2027
+DESCRIPTION:CFP: https://sessionize.com/ba-beyond-27/\nWebsite: https://ba-beyond.eu\nStatus: closed (unverified)
+URL:https://sessionize.com/ba-beyond-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6267-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270131
+SUMMARY:CFP closes: Data Conference Switzerland 2027
+DESCRIPTION:CFP: https://sessionize.com/data-conference-switzerland-2027\nWebsite: https://data-conference.ch/\nStatus: open (unverified)
+URL:https://sessionize.com/data-conference-switzerland-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6268-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270301
+SUMMARY:CFP closes: JSNation 2027
+DESCRIPTION:CFP: https://gitnation.com/events/jsnation-2027/cfp\nWebsite: https://jsnation.com/\nStatus: open (unverified)
+URL:https://gitnation.com/events/jsnation-2027/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6269-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270301
+SUMMARY:CFP closes: OffensiveCon 2027
+DESCRIPTION:CFP: https://cfp.offensivecon.org\nWebsite: https://pretalx.com/offensivecon27/\nStatus: open (unverified)
+URL:https://cfp.offensivecon.org
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6270-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270205
+SUMMARY:CFP closes: React Summit 2027
+DESCRIPTION:CFP: https://gitnation.com/events/react-summit-2027/cfp\nWebsite: https://reactsummit.com/\nStatus: open (unverified)
+URL:https://gitnation.com/events/react-summit-2027/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6271-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270117
+SUMMARY:CFP closes: Security BSides Dublin 2027
+DESCRIPTION:CFP: https://sessionize.com/security-bsides-dublin-2027\nWebsite: https://www.bsidesdub.ie\nStatus: open (unverified)
+URL:https://sessionize.com/security-bsides-dublin-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6272-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261130
+SUMMARY:CFP closes: BA & Beyond Europe Stockholm 2027
+DESCRIPTION:CFP: https://sessionize.com/ba-beyond-27/\nWebsite: https://ba-beyond.eu\nStatus: closed (unverified)
+URL:https://sessionize.com/ba-beyond-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6273-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270215
+SUMMARY:CFP closes: Cloud Native Days Romania 2027
+DESCRIPTION:CFP: https://sessionize.com/cloud-native-days-romania-2027\nWebsite: https://cloudnativedays.ro/\nStatus: open (unverified)
+URL:https://sessionize.com/cloud-native-days-romania-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6276-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270122
+SUMMARY:CFP closes: MakeIT AI 2027
+DESCRIPTION:CFP: https://sessionize.com/makeit-ai-jcon-2027\nWebsite: https://makeit.si/\nStatus: open (unverified)
+URL:https://sessionize.com/makeit-ai-jcon-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6277-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270324
+SUMMARY:CFP closes: Planview Connect 2027
+DESCRIPTION:CFP: https://sessionize.com/planview-connect-2027\nWebsite: https://www.planviewconnect.com/\nStatus: open (unverified)
+URL:https://sessionize.com/planview-connect-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6278-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270110
+SUMMARY:CFP closes: RustWeek 2027
+DESCRIPTION:CFP: https://sessionize.com/rustweek-2027/\nWebsite: https://rustweek.org\nStatus: open (unverified)
+URL:https://sessionize.com/rustweek-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6279-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261130
+SUMMARY:CFP closes: BA & Beyond Europe Copenhagen 2027
+DESCRIPTION:CFP: https://sessionize.com/ba-beyond-27/\nWebsite: https://ba-beyond.eu\nStatus: closed (unverified)
+URL:https://sessionize.com/ba-beyond-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6280-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270207
+SUMMARY:CFP closes: DevOpsDays Geneva 2027
+DESCRIPTION:CFP: https://devopsdays-geneva.ch/cfp_submit.php\nWebsite: https://devopsdays.org/events/2024-geneva/welcome/\nStatus: open (unverified)
+URL:https://devopsdays-geneva.ch/cfp_submit.php
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6281-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270108
+SUMMARY:CFP closes: JNation 2027
+DESCRIPTION:CFP: https://sessionize.com/jnation-2027/\nWebsite: https://jnation.pt/\nStatus: open (unverified)
+URL:https://sessionize.com/jnation-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6282-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270131
+SUMMARY:CFP closes: OW2con'27 2027
+DESCRIPTION:CFP: https://pretalx.com/ow2con-2027/cfp\nWebsite: https://www.ow2con.org/\nStatus: open (unverified)
+URL:https://pretalx.com/ow2con-2027/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6283-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261003
+SUMMARY:CFP closes: Web Rebels 2027
+DESCRIPTION:CFP: https://sessionize.com/web-rebels-2027\nWebsite: https://webrebels.org/\nStatus: closed (unverified)
+URL:https://sessionize.com/web-rebels-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6284-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261215
+SUMMARY:CFP closes: WeTest Athens 2027
+DESCRIPTION:CFP: https://cfp.sched.com/speaker/Dpc0BSySFO/event\nWebsite: https://www.wetest-athens.gr\nStatus: closed (unverified)
+URL:https://cfp.sched.com/speaker/Dpc0BSySFO/event
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6285-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270129
+SUMMARY:CFP closes: dotSoftwareFactory 2027
+DESCRIPTION:CFP: https://www.dotsoftwarefactory.com/callforpapers\nWebsite: https://www.dotsoftwarefactory.com/\nStatus: open (unverified)
+URL:https://www.dotsoftwarefactory.com/callforpapers
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6286-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261201
+SUMMARY:CFP closes: EUCtech 2027
+DESCRIPTION:CFP: https://sessionize.com/euctech-denmark-conference-2027/\nWebsite: https://conference.euctech.dk\nStatus: closed (unverified)
+URL:https://sessionize.com/euctech-denmark-conference-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6288-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261001
+SUMMARY:CFP closes: WebExpo 2027
+DESCRIPTION:CFP: https://www.linkedin.com/company/923725\nWebsite: https://webexpo.net\nStatus: closed (unverified)
+URL:https://www.linkedin.com/company/923725
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6289-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261130
+SUMMARY:CFP closes: BA & Beyond Europe Mechelen 2027
+DESCRIPTION:CFP: https://sessionize.com/ba-beyond-27/\nWebsite: https://ba-beyond.eu\nStatus: closed (unverified)
+URL:https://sessionize.com/ba-beyond-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6290-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270429
+SUMMARY:CFP closes: Conf42 Database DevOps 2027
+DESCRIPTION:CFP: https://cfp.ninja/e/conf42-dbd-2027\nWebsite: https://www.conf42.com/dbd2026\nStatus: open (unverified)
+URL:https://cfp.ninja/e/conf42-dbd-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6291-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261208
+SUMMARY:CFP closes: DevSum 2027
+DESCRIPTION:CFP: https://sessionize.com/devsum-2027/\nWebsite: https://devsum.se/\nStatus: closed (unverified)
+URL:https://sessionize.com/devsum-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6294-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270129
+SUMMARY:CFP closes: NG Baguette Conf 2027
+DESCRIPTION:CFP: https://conference-hall.io/ng-baguette-conf-2027\nWebsite: https://ngbaguette.angulardevs.fr/\nStatus: open (unverified)
+URL:https://conference-hall.io/ng-baguette-conf-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6295-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270317
+SUMMARY:CFP closes: CloudLand 2027
+DESCRIPTION:CFP: https://sessionize.com/cloudland-2027/\nWebsite: https://www.cloudland.org/en/home/\nStatus: open (unverified)
+URL:https://sessionize.com/cloudland-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6296-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270117
+SUMMARY:CFP closes: Domain-Driven Design Europe and Data Mesh Live 2027
+DESCRIPTION:CFP: https://sessionize.com/aardling27/\nWebsite: https://dddeurope.com/\nStatus: open (unverified)
+URL:https://sessionize.com/aardling27/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6297-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270517
+SUMMARY:CFP closes: Unhacked 360 Germany: FutureSec Summit 2027
+DESCRIPTION:CFP: https://l1nq.com/odz0e32\nWebsite: https://momentera.org/conference/unhacked-360-germany-futuresec-world-summit\nStatus: open (unverified)
+URL:https://l1nq.com/odz0e32
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6298-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261221
+SUMMARY:CFP closes: AI & Copilot Summit 01.-02. Juni 2027
+DESCRIPTION:CFP: https://sessionize.com/ai-copilot-summit-01-02-juni-2027\nWebsite: https://events.m365-summits.de/AICopilotSummit0102Juni2027\nStatus: closed (unverified)
+URL:https://sessionize.com/ai-copilot-summit-01-02-juni-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6299-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261111
+SUMMARY:CFP closes: OSSFE 2027
+DESCRIPTION:CFP: https://pretalx.com/ossfe2027/cfp\nWebsite: https://ossfe.org/\nStatus: closed (unverified)
+URL:https://pretalx.com/ossfe2027/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6300-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270514
+SUMMARY:CFP closes: EUCTech Oslo 2027
+DESCRIPTION:CFP: https://sessionize.com/euctech-2027/\nWebsite: https://euctech.no/\nStatus: open (unverified)
+URL:https://sessionize.com/euctech-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6301-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261231
+SUMMARY:CFP closes: NTD 2027
+DESCRIPTION:CFP: https://sessionize.com/ntd-2027/\nWebsite: https://sessionize.com/ntd-2027/\nStatus: open (unverified)
+URL:https://sessionize.com/ntd-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6305-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270121
+SUMMARY:CFP closes: Cloud Native Days France 2027
+DESCRIPTION:CFP: https://cloudnativedays.fr/cfp\nWebsite: https://www.cloudnativedays.fr/\nStatus: open (unverified)
+URL:https://cloudnativedays.fr/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6306-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261130
+SUMMARY:CFP closes: Craft Conference 2027
+DESCRIPTION:CFP: https://craft-conf.com/2027/join-as-a-speaker/\nWebsite: https://craft-conf.com/2024\nStatus: closed (unverified)
+URL:https://craft-conf.com/2027/join-as-a-speaker/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6308-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270103
+SUMMARY:CFP closes: BSides Kristiansand 2027
+DESCRIPTION:CFP: https://sessionize.com/bsides-kristiansand-2027/\nWebsite: https://bsideskrs.no/\nStatus: open (unverified)
+URL:https://sessionize.com/bsides-kristiansand-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6310-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261018
+SUMMARY:CFP closes: AI Con USA 2027
+DESCRIPTION:CFP: https://aiconusa.techwell.com/speak-ai-con-usa\nWebsite: https://aiconusa.techwell.com\nStatus: closed (unverified)
+URL:https://aiconusa.techwell.com/speak-ai-con-usa
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6312-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270208
+SUMMARY:CFP closes: Codegarden 2027
+DESCRIPTION:CFP: https://sessionize.com/codegarden-2027/\nWebsite: https://codegarden.umbraco.com/\nStatus: open (unverified)
+URL:https://sessionize.com/codegarden-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6315-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261213
+SUMMARY:CFP closes: 21st Silicon Saxony Days 2027
+DESCRIPTION:CFP: https://sessionize.com/21st-silicon-saxony-days/\nWebsite: https://www.silicon-saxony-day.de/\nStatus: closed (unverified)
+URL:https://sessionize.com/21st-silicon-saxony-days/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6316-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270111
+SUMMARY:CFP closes: University:Future Festival 2027
+DESCRIPTION:CFP: https://sessionize.com/universityfuture-festival-2027-arts/\nWebsite: https://festival.hfd.digital/\nStatus: open (unverified)
+URL:https://sessionize.com/universityfuture-festival-2027-arts/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6318-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261103
+SUMMARY:CFP closes: enterJS 2027
+DESCRIPTION:CFP: https://enterjs.de/cfp.php\nWebsite: https://enterjs.de\nStatus: closed (unverified)
+URL:https://enterjs.de/cfp.php
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6321-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270309
+SUMMARY:CFP closes: SREday Katowice 2027 Q2 2027
+DESCRIPTION:CFP: https://cfp.ninja/e/sreday-2027-katowice-q2\nWebsite: https://sreday.com/2027-katowice-q2/\nStatus: open (unverified)
+URL:https://cfp.ninja/e/sreday-2027-katowice-q2
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6322-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270129
+SUMMARY:CFP closes: AI in Production 2027
+DESCRIPTION:CFP: https://ai-in-production.jumpingrivers.com/#abstracts\nWebsite: https://www.aiinproduction.com\nStatus: open (unverified)
+URL:https://ai-in-production.jumpingrivers.com/#abstracts
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6323-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270228
+SUMMARY:CFP closes: Azure Bootcamp Switzerland 2027
+DESCRIPTION:CFP: https://sessionize.com/azure-bootcamp-switzerland-2027/\nWebsite: https://azurebootcamp.ch\nStatus: open (unverified)
+URL:https://sessionize.com/azure-bootcamp-switzerland-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6324-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270513
+SUMMARY:CFP closes: Conf42 AI Governance 2027
+DESCRIPTION:CFP: https://cfp.ninja/e/conf42-aigovernance-2027\nWebsite: https://www.conf42.com/aigovernance2027\nStatus: open (unverified)
+URL:https://cfp.ninja/e/conf42-aigovernance-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6326-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270513
+SUMMARY:CFP closes: LLMday NYC 2027 Q2 2027
+DESCRIPTION:CFP: https://cfp.ninja/e/llmday-2027-nyc-q2\nWebsite: https://llmday.com/2027-nyc-q2/\nStatus: open (unverified)
+URL:https://cfp.ninja/e/llmday-2027-nyc-q2
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6327-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270328
+SUMMARY:CFP closes: TechReady 2027
+DESCRIPTION:CFP: https://conference-hall.io/techready-2027\nWebsite: https://www.linkedin.com/company/techreadylive/\nStatus: open (unverified)
+URL:https://conference-hall.io/techready-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6328-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270215
+SUMMARY:CFP closes: The hidden costs of AI and the price of dependence 2027
+DESCRIPTION:CFP: https://sessionize.com/hidden-costs-of-ai-2027/\nWebsite: https://groupement-numerique.fr/road-to-geneva\nStatus: open (unverified)
+URL:https://sessionize.com/hidden-costs-of-ai-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6329-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270111
+SUMMARY:CFP closes: PG DATA 2027
+DESCRIPTION:CFP: https://sessionize.com/pg-data-2027/\nWebsite: https://2026.pg-data.org/\nStatus: open (unverified)
+URL:https://sessionize.com/pg-data-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6330-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261231
+SUMMARY:CFP closes: Data Saturday 2027
+DESCRIPTION:CFP: https://sessionize.com/data-saturday-croatia-2027/\nWebsite: https://datasaturdays.com/Event/20260221-datasaturday0082\nStatus: open (unverified)
+URL:https://sessionize.com/data-saturday-croatia-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6331-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270221
+SUMMARY:CFP closes: Berlin Buzzwords 2027
+DESCRIPTION:CFP: https://pretalx.com/bbuzz27/cfp\nWebsite: https://2024.berlinbuzzwords.de\nStatus: open (unverified)
+URL:https://pretalx.com/bbuzz27/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6332-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270228
+SUMMARY:CFP closes: Cloud Native Summit 2027
+DESCRIPTION:CFP: https://sessionize.com/cloud-native-summit-2027/\nWebsite: https://cloudnativesummit.de/\nStatus: open (unverified)
+URL:https://sessionize.com/cloud-native-summit-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6335-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270113
+SUMMARY:CFP closes: European Power Platform Conference 2027
+DESCRIPTION:CFP: https://sessionize.com/eppc27/\nWebsite: https://www.sharepointeurope.com/european-power-platform-conference/\nStatus: open (unverified)
+URL:https://sessionize.com/eppc27/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6337-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261113
+SUMMARY:CFP closes: ILA Women and Leadership Conference 2027
+DESCRIPTION:CFP: https://sessionize.com/ila-8th-women-and-leadership-conference/\nWebsite: https://ilaglobalnetwork.org/events/8th-women-and-leadership-conference/\nStatus: closed (unverified)
+URL:https://sessionize.com/ila-8th-women-and-leadership-conference/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6342-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270501
+SUMMARY:CFP closes: Accelerate Tomorrow AI Summit 2027
+DESCRIPTION:CFP: https://www.acceleratetomorrow.com/become-a-speaker#speakersform\nWebsite: https://www.acceleratetomorrow.com\nStatus: open (unverified)
+URL:https://www.acceleratetomorrow.com/become-a-speaker#speakersform
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6344-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270131
+SUMMARY:CFP closes: Convergence 2027
+DESCRIPTION:CFP: https://pretalx.com/convergence-2027/cfp\nWebsite: https://www.convergescience.org/\nStatus: open (unverified)
+URL:https://pretalx.com/convergence-2027/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6346-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270228
+SUMMARY:CFP closes: Devoxx Poland 2027
+DESCRIPTION:CFP: https://devoxxpl27.cfp.dev/\nWebsite: https://devoxx.pl/\nStatus: open (unverified)
+URL:https://devoxxpl27.cfp.dev/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6348-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270221
+SUMMARY:CFP closes: DevConf.CZ 2027
+DESCRIPTION:CFP: https://pretalx.devconf.info/devconf-cz-2027/cfp\nWebsite: https://www.devconf.info/cz/\nStatus: open (unverified)
+URL:https://pretalx.devconf.info/devconf-cz-2027/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6350-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261218
+SUMMARY:CFP closes: eduWeb Summit 2027
+DESCRIPTION:CFP: https://sessionize.com/eduwebsummit2027/\nWebsite: https://www.eduwebsummit.com\nStatus: closed (unverified)
+URL:https://sessionize.com/eduwebsummit2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6353-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270131
+SUMMARY:CFP closes: AI Conf 2027
+DESCRIPTION:CFP: https://sessionize.com/ai-conf-2027/\nWebsite: https://www.aiconf.it\nStatus: open (unverified)
+URL:https://sessionize.com/ai-conf-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6354-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270429
+SUMMARY:CFP closes: AWS Community Summit Birmingham 2027
+DESCRIPTION:CFP: https://sessionize.com/aws-community-summit-birmingham-20266087/\nWebsite: https://www.comsum.co.uk/brum-27\nStatus: open (unverified)
+URL:https://sessionize.com/aws-community-summit-birmingham-20266087/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6355-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270527
+SUMMARY:CFP closes: Conf42 Feature Flags 2027
+DESCRIPTION:CFP: https://cfp.ninja/e/conf42-featureflags-2027\nWebsite: https://www.conf42.com/featureflags2027\nStatus: open (unverified)
+URL:https://cfp.ninja/e/conf42-featureflags-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6356-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270129
+SUMMARY:CFP closes: OWASP Global AppSec EU 2027
+DESCRIPTION:CFP: https://sessionize.com/owasp-global-appsec-eu-2027-cfp-vienn/\nWebsite: https://owasp.glueup.com/event/owasp-global-appsec-eu-2025-123983/\nStatus: open (unverified)
+URL:https://sessionize.com/owasp-global-appsec-eu-2027-cfp-vienn/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6359-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270228
+SUMMARY:CFP closes: Sunny Tech 2027
+DESCRIPTION:CFP: https://conference-hall.io/sunny-tech-2027\nWebsite: https://sunny-tech.io/\nStatus: open (unverified)
+URL:https://conference-hall.io/sunny-tech-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6360-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270513
+SUMMARY:CFP closes: Normandie.ai 2027
+DESCRIPTION:CFP: https://conference-hall.io/normandie-ai-2026\nWebsite: https://normandie.ai\nStatus: open (unverified)
+URL:https://conference-hall.io/normandie-ai-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6361-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:CFP closes: Power Summit 2027
+DESCRIPTION:CFP: https://sessionize.com/power-summit-14-15-juli-2026-copy/\nWebsite: https://events.m365-summits.de/PowerSummit1415Juli2026#/\nStatus: open (unverified)
+URL:https://sessionize.com/power-summit-14-15-juli-2026-copy/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6364-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270120
+SUMMARY:CFP closes: Homebrew Con 2027
+DESCRIPTION:CFP: https://sessionize.com/aha-homebrew-con-2027/\nWebsite: https://homebrewcon.org/\nStatus: open (unverified)
+URL:https://sessionize.com/aha-homebrew-con-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6365-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270417
+SUMMARY:CFP closes: Security BSides CDMX 2027
+DESCRIPTION:CFP: https://sessionize.com/bsidescdmx27/\nWebsite: https://bsidescdmx.org/en\nStatus: open (unverified)
+URL:https://sessionize.com/bsidescdmx27/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6367-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270106
+SUMMARY:CFP closes: Scenic City Summit 2027
+DESCRIPTION:CFP: https://sessionize.com/SCS2027/\nWebsite: https://sceniccitysummit.com\nStatus: open (unverified)
+URL:https://sessionize.com/SCS2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6368-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261214
+SUMMARY:CFP closes: Visual Studio Live! & Artificial Intelligence Live! 2027
+DESCRIPTION:CFP: https://sessionize.com/VSLAILMSHQ27/\nWebsite: https://vslive.com/events/microsofthq-2027/home.aspx\nStatus: closed (unverified)
+URL:https://sessionize.com/VSLAILMSHQ27/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6369-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270115
+SUMMARY:CFP closes: JuliaCon 2027
+DESCRIPTION:CFP: https://pretalx.com/juliacon-2027/cfp\nWebsite: https://juliacon.org/2024/\nStatus: open (unverified)
+URL:https://pretalx.com/juliacon-2027/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6370-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261214
+SUMMARY:CFP closes: TechMentor & Cybersecurity Live 2027
+DESCRIPTION:CFP: https://sessionize.com/TMCLMSHQ27/\nWebsite: https://techmentorevents.com/events/microsofthq-2027/home.aspx\nStatus: closed (unverified)
+URL:https://sessionize.com/TMCLMSHQ27/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6373-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270228
+SUMMARY:CFP closes: RenderATL 2027
+DESCRIPTION:CFP: https://sessionize.com/renderatl-2027/\nWebsite: https://www.renderatl.com/\nStatus: open (unverified)
+URL:https://sessionize.com/renderatl-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6374-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270722
+SUMMARY:CFP closes: Conf42 Software Supply Chain Security 2027
+DESCRIPTION:CFP: https://cfp.ninja/e/conf42-supplychain-2027\nWebsite: https://www.conf42.com/supplychain2027\nStatus: open (unverified)
+URL:https://cfp.ninja/e/conf42-supplychain-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6377-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270531
+SUMMARY:CFP closes: DynamicsCon Regional Midwest 2027
+DESCRIPTION:CFP: https://sessionize.com/dynamicscon-regional-midwest-USA/\nWebsite: https://www.eventbrite.com/e/2000484907209?aff=oddtdtcreator\nStatus: open (unverified)
+URL:https://sessionize.com/dynamicscon-regional-midwest-USA/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6381-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270227
+SUMMARY:CFP closes: CYB3R DAYS Czechia 2027
+DESCRIPTION:CFP: https://sessionize.com/cyb3r-days-2027/\nWebsite: https://www.cyb3r-days.com\nStatus: open (unverified)
+URL:https://sessionize.com/cyb3r-days-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6384-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270812
+SUMMARY:CFP closes: Conf42 AI Evals 2027
+DESCRIPTION:CFP: https://cfp.ninja/e/conf42-aievals-2027\nWebsite: https://www.conf42.com/aievals2027\nStatus: open (unverified)
+URL:https://cfp.ninja/e/conf42-aievals-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6385-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270331
+SUMMARY:CFP closes: Escape 2027
+DESCRIPTION:CFP: https://sessionize.com/escape-2027/\nWebsite: https://escconf.com/\nStatus: open (unverified)
+URL:https://sessionize.com/escape-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6387-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270625
+SUMMARY:CFP closes: Infobip Shift Zadar 2027
+DESCRIPTION:CFP: https://sessionize.com/infobip-shift-zadar-2027/\nWebsite: https://shift.infobip.com\nStatus: open (unverified)
+URL:https://sessionize.com/infobip-shift-zadar-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6391-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270630
+SUMMARY:CFP closes: BSides Kraków 2027
+DESCRIPTION:CFP: https://sessionize.com/bsides-krakow-2027/\nWebsite: https://bsideskrakow.pl\nStatus: open (unverified)
+URL:https://sessionize.com/bsides-krakow-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6392-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270131
+SUMMARY:CFP closes: STARWEST 2027
+DESCRIPTION:CFP: https://starwestconf.com/speak-starwest\nWebsite: https://starwest.techwell.com\nStatus: open (unverified)
+URL:https://starwestconf.com/speak-starwest
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6395-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270429
+SUMMARY:CFP closes: CMS Conf 2027
+DESCRIPTION:CFP: https://sessionize.com/cms-conf-2027/\nWebsite: https://cmsconf.com\nStatus: open (unverified)
+URL:https://sessionize.com/cms-conf-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6396-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270826
+SUMMARY:CFP closes: Conf42 AI Agents 2027
+DESCRIPTION:CFP: https://cfp.ninja/e/conf42-agents-2027\nWebsite: https://www.conf42.com/agents2026\nStatus: open (unverified)
+URL:https://cfp.ninja/e/conf42-agents-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6399-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20261130
+SUMMARY:CFP closes: Civo Navigate 2027
+DESCRIPTION:CFP: https://sessionize.com/civo-navigate-london-2027/\nWebsite: https://www.civo.com/navigate/north-america\nStatus: closed (unverified)
+URL:https://sessionize.com/civo-navigate-london-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6400-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270630
+SUMMARY:CFP closes: AWS Community Summit 2027
+DESCRIPTION:CFP: https://sessionize.com/aws-community-summit-manchester-20265638/\nWebsite: https://www.comsum.co.uk\nStatus: open (unverified)
+URL:https://sessionize.com/aws-community-summit-manchester-20265638/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6406-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270916
+SUMMARY:CFP closes: Conf42 Context Engineering 2027
+DESCRIPTION:CFP: https://cfp.ninja/e/conf42-context-2027\nWebsite: https://www.conf42.com/context2027\nStatus: open (unverified)
+URL:https://cfp.ninja/e/conf42-context-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6409-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270503
+SUMMARY:CFP closes: DotAI 2027
+DESCRIPTION:CFP: https://www.dotai.io/cfp2027\nWebsite: https://www.dotai.io/\nStatus: open (unverified)
+URL:https://www.dotai.io/cfp2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6412-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20270801
+SUMMARY:CFP closes: OffensiveCon Tokyo 2027
+DESCRIPTION:CFP: https://cfp.offensivecon.jp\nWebsite: https://pretalx.com/offensivecon27-tokyo/\nStatus: open (unverified)
+URL:https://cfp.offensivecon.jp
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6415-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20271106
+SUMMARY:CFP closes: Arcasiles Community Talks 2027
+DESCRIPTION:CFP: https://sessionize.com/arcasiles-speaker-matching-program-spain/\nWebsite: https://arcasiles.com\nStatus: open (unverified)
+URL:https://sessionize.com/arcasiles-speaker-matching-program-spain/
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6426-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20271021
+SUMMARY:CFP closes: Conf42 Platform Engineering 2027
+DESCRIPTION:CFP: https://cfp.ninja/e/conf42-platform-2027\nWebsite: https://www.conf42.com/platform2024\nStatus: open (unverified)
+URL:https://cfp.ninja/e/conf42-platform-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6428-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20271104
+SUMMARY:CFP closes: Conf42 Software Delivery 2027
+DESCRIPTION:CFP: https://cfp.ninja/e/conf42-softwaredelivery-2027\nWebsite: https://www.conf42.com/softwaredelivery2027\nStatus: open (unverified)
+URL:https://cfp.ninja/e/conf42-softwaredelivery-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-6433-cfp-close@event-atlas
+DTSTAMP:20261224T085105Z
+DTSTART;VALUE=DATE:20271118
+SUMMARY:CFP closes: Conf42 Chaos Engineering 2027
+DESCRIPTION:CFP: https://cfp.ninja/e/conf42-chaos-2027\nWebsite: https://www.conf42.com/ce2024\nStatus: open (unverified)
+URL:https://cfp.ninja/e/conf42-chaos-2027
+END:VEVENT
+END:VCALENDAR

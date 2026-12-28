@@ -1,0 +1,35 @@
+# Cloudflare Workers static assets: response headers.
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+
+# Fonts never change under the same filename.
+/assets/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# The avatar photo is likewise stable under its current name.
+/assets/photos/*
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+
+# The CFP data is regenerated (and redeployed) whenever the tracker changes —
+# keep it short-lived so a refresh is visible quickly, not cached for a day.
+/data/*
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+
+# index.html, style.css, app.js, theme.js have no cache-busting query param
+# (unlike the parent site's ?v= hashes), so keep them revalidating often.
+/index.html
+  Cache-Control: public, max-age=600, must-revalidate
+
+/style.css
+  Cache-Control: public, max-age=600, must-revalidate
+
+/app.js
+  Cache-Control: public, max-age=600, must-revalidate
+
+/theme.js
+  Cache-Control: public, max-age=600, must-revalidate

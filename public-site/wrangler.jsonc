@@ -1,0 +1,17 @@
+// Call Stack (cfps.rushabhshah.dev) on Cloudflare Workers static assets.
+// Same pattern as rushabhshah.dev itself: assets only, no Worker script, so
+// every request is a free asset request. Deploy manually with `wrangler
+// deploy` from this directory after running `npm run export:public` in the
+// parent event-atlas project to refresh data/cfps.json and data/cfps.ics.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "callstack-cfps",
+  "compatibility_date": "2026-10-01",
+  "assets": {
+    "directory": ".",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+  "workers_dev": true,
+  "routes": [{ "pattern": "cfps.rushabhshah.dev", "custom_domain": true }]
+}

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#050a1c" />
+  <meta name="color-scheme" content="dark light" />
+  <title>Call Stack — a CFP radar by Rushabh Shah</title>
+  <meta name="description" content="Open conference CFPs in cloud-native, Kubernetes, DevOps, SRE, and observability — curated and tracked by Rushabh Shah, Docker Captain and Grafana Champion." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Call Stack — a CFP radar by Rushabh Shah" />
+  <meta property="og:description" content="Open conference CFPs in cloud-native, Kubernetes, DevOps, SRE, and observability." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23010409'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='monospace' font-size='30' font-weight='700' fill='%2358a6ff'%3E%7B%7D%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    (function () {
+      try {
+        var pref = localStorage.getItem("theme");
+        if (["light", "system", "dark"].indexOf(pref) === -1) pref = "system";
+        var resolved = pref === "system" ? (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light") : pref;
+        document.documentElement.dataset.theme = resolved;
+        document.documentElement.dataset.pref = pref;
+        document.documentElement.style.colorScheme = resolved;
+      } catch (_) {}
+    })();
+  </script>
+</head>
+<body class="rs-js">
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="wordmark" href="#">
+        <span class="wordmark-tag">cfp()</span>
+        <span class="wordmark-name">Call Stack</span>
+      </a>
+      <div class="header-controls">
+        <div class="seg" role="radiogroup" aria-label="Theme">
+          <button type="button" role="radio" data-value="light" aria-checked="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+            <span class="sr-only">Light</span>
+          </button>
+          <button type="button" role="radio" data-value="system" aria-checked="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            <span class="sr-only">System</span>
+          </button>
+          <button type="button" role="radio" data-value="dark" aria-checked="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+            <span class="sr-only">Dark</span>
+          </button>
+        </div>
+        <a class="btn btn-ghost" href="https://rushabhshah.dev/" target="_blank" rel="noreferrer">rushabhshah.dev ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <span class="eyebrow"><span class="dot"></span>read-only · updated daily</span>
+      <h1>Every open CFP I'm tracking, <span class="grad">in one stack.</span></h1>
+      <p class="hero-sub">
+        A personal, evidence-first radar of conference calls-for-papers across cloud-native, Kubernetes,
+        DevOps, SRE, and observability — the same tracker I use to pick my own next talk. Nothing here is
+        editable from this site: it's a static mirror of one person's own notes, not a crowd-edited directory.
+      </p>
+      <p class="meta" id="meta-line">Loading…</p>
+    </section>
+
+    <section class="container">
+      <section class="panel controls">
+        <label class="search-field">
+          Search
+          <input type="search" id="filter-search" placeholder="Conference name…" autocomplete="off" />
+        </label>
+        <label>
+          Status
+          <select id="filter-status">
+            <option value="">All</option>
+            <option value="open">Open</option>
+            <option value="not_open">Not open yet</option>
+            <option value="closed">Closed</option>
+            <option value="unknown">Unknown</option>
+          </select>
+        </label>
+        <label>
+          Country
+          <select id="filter-country">
+            <option value="">All countries</option>
+          </select>
+        </label>
+        <label>
+          Closing within
+          <select id="filter-days">
+            <option value="">Any time</option>
+            <option value="7">7 days</option>
+            <option value="14">14 days</option>
+            <option value="30">30 days</option>
+          </select>
+        </label>
+        <label class="checkbox">
+          <input type="checkbox" id="filter-verified" />
+          Verified only
+        </label>
+        <button id="clear-filters" class="btn btn-ghost" type="button">Clear filters</button>
+        <span class="spacer"></span>
+        <a id="download-ics" class="btn btn-primary" href="data/cfps.ics" download>↓ Add to calendar (.ics)</a>
+      </section>
+
+      <div class="results-bar">
+        <p class="results-count" id="results-count"></p>
+        <div class="seg seg--view" role="radiogroup" aria-label="View">
+          <button type="button" role="radio" data-view="list" aria-checked="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+            <span class="sr-only">List</span>
+          </button>
+          <button type="button" role="radio" data-view="map" aria-checked="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 20l-6-3V4l6 3m0 13l6-3m-6 3V7m6 10l6 3V7l-6-3m0 13V4m0 3L9 4"/></svg>
+            <span class="sr-only">Map</span>
+          </button>
+        </div>
+      </div>
+
+      <section class="panel table-panel" id="view-list">
+        <div class="table-scroll">
+          <table id="cfp-table">
+            <thead>
+              <tr>
+                <th>Conference</th>
+                <th>Location</th>
+                <th>Domains</th>
+                <th>CFP closes</th>
+                <th>Status</th>
+                <th>Link</th>
+              </tr>
+            </thead>
+            <tbody id="cfp-rows">
+              <tr><td colspan="6" class="empty">Loading…</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="empty" id="empty-state" hidden>Nothing matches. Clear a filter or two.</p>
+      </section>
+
+      <section class="panel map-panel" id="view-map" hidden>
+        <div id="map-container">
+          <svg id="map-svg" role="img" aria-label="Map of upcoming CFP locations"></svg>
+          <div id="map-tooltip" class="map-tooltip" hidden></div>
+        </div>
+        <p class="map-caption">
+          Country-level, not exact venues — circle size is how many open-tracked editions are in that country.
+          Hover a dot for names, click to filter the list to that country.
+        </p>
+      </section>
+    </section>
+
+    <section class="container">
+      <section class="panel about-panel">
+        <img class="about-avatar" src="assets/photos/rushabh-avatar.webp" alt="Rushabh Shah" width="72" height="72" />
+        <div class="about-copy">
+          <p class="about-kicker">curated by</p>
+          <h2 class="about-name">Rushabh Shah</h2>
+          <p class="about-bio">
+            Docker Captain, Grafana Champion, and DevOps engineer speaking and writing on Kubernetes and
+            observability. I built Call Stack to find my own next stage — if you're hunting for the same
+            conferences, it's yours too.
+          </p>
+          <div class="about-links">
+            <a class="btn btn-primary" href="https://rushabhshah.dev/speaking/" target="_blank" rel="noreferrer">Invite me to speak →</a>
+            <a class="btn btn-ghost" href="https://rushabhshah.dev/blog/" target="_blank" rel="noreferrer">Read the blog</a>
+            <a class="icon-link" href="https://github.com/iamrushabhshahh" target="_blank" rel="noreferrer" aria-label="GitHub">GitHub</a>
+            <a class="icon-link" href="https://www.linkedin.com/in/iamrushabhshahh/" target="_blank" rel="noreferrer" aria-label="LinkedIn">LinkedIn</a>
+            <a class="icon-link" href="https://x.com/iamrushabhshahh" target="_blank" rel="noreferrer" aria-label="X">X</a>
+          </div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="wordmark" href="#">
+          <span class="wordmark-tag">cfp()</span>
+          <span class="wordmark-name">Call Stack</span>
+        </a>
+        <p>
+          A personal, read-only CFP radar — one person's own tracker, not a crowd-edited
+          directory or an aggregator with a completeness guarantee.
+        </p>
+      </div>
+      <div>
+        <p class="footer-h">Data</p>
+        <ul>
+          <li>This tracker's own CFP records</li>
+          <li>Some verified against the organiser's page — see the "verified" filter</li>
+          <li>Read-only: no write access exists on this site</li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-h">Elsewhere</p>
+        <ul>
+          <li><a href="https://rushabhshah.dev/" target="_blank" rel="noreferrer">rushabhshah.dev</a></li>
+          <li><a href="https://rushabhshah.dev/speaking/" target="_blank" rel="noreferrer">Speaking</a></li>
+          <li><a href="https://rushabhshah.dev/blog/" target="_blank" rel="noreferrer">Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-h">Credits</p>
+        <ul>
+          <li><a href="https://www.naturalearthdata.com/" target="_blank" rel="noreferrer">Natural Earth</a> map data</li>
+          <li><a href="https://github.com/topojson/world-atlas" target="_blank" rel="noreferrer">world-atlas</a> topojson</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-fine">
+      <span>© 2026 Rushabh Shah. Generated from a local, single-user tracker — not an aggregator, no completeness claimed.</span>
+      <span><a href="https://rushabhshah.dev/">rushabhshah.dev</a></span>
+    </div>
+  </footer>
+
+  <script src="theme.js"></script>
+  <script src="geo-data.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
