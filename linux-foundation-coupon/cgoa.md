@@ -2,7 +2,7 @@
 
 # CGOA Discount Code: 30% Off with RUSHABH30
 
-Updated December 2026 · Certified GitOps Associate
+Updated January 2027 · Certified GitOps Associate
 
 RUSHABH30
 

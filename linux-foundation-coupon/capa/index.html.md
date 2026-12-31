@@ -2,7 +2,7 @@
 
 # CAPA Discount Code: 30% Off with RUSHABH30
 
-Updated December 2026 · Certified Argo Project Associate
+Updated January 2027 · Certified Argo Project Associate
 
 RUSHABH30
 

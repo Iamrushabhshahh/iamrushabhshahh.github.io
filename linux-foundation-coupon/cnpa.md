@@ -2,7 +2,7 @@
 
 # CNPA Discount Code: 30% Off with RUSHABH30
 
-Updated December 2026 · Certified Cloud Native Platform Engineering Associate
+Updated January 2027 · Certified Cloud Native Platform Engineering Associate
 
 RUSHABH30
 

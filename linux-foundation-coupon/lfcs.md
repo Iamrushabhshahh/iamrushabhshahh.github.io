@@ -2,7 +2,7 @@
 
 # LFCS Discount Code: 30% Off with RUSHABH30
 
-Updated December 2026 · Linux Foundation Certified System Administrator
+Updated January 2027 · Linux Foundation Certified System Administrator
 
 RUSHABH30
 

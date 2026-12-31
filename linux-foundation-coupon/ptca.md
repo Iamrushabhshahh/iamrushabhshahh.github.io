@@ -2,7 +2,7 @@
 
 # PTCA Discount Code: 30% Off with RUSHABH30
 
-Updated December 2026 · PyTorch Certified Associate
+Updated January 2027 · PyTorch Certified Associate
 
 RUSHABH30
 

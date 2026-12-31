@@ -2,7 +2,7 @@
 
 # CBA Discount Code: 30% Off with RUSHABH30
 
-Updated December 2026 · Certified Backstage Associate
+Updated January 2027 · Certified Backstage Associate
 
 RUSHABH30
 

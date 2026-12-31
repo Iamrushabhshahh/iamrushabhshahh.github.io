@@ -2,7 +2,7 @@
 
 # Kubestronaut Discount Code: 30% Off with RUSHABH30
 
-Updated December 2026 · Kubestronaut bundle (KCNA + KCSA + CKA + CKAD + CKS)
+Updated January 2027 · Kubestronaut bundle (KCNA + KCSA + CKA + CKAD + CKS)
 
 RUSHABH30
 
