@@ -46,7 +46,7 @@ const FACTS = [
   { k: 'Name', v: person.name },
   { k: 'Title', v: `${person.jobTitle}, ${person.employer}` },
   { k: 'Based in', v: 'Ahmedabad, India (IST, UTC+5:30)' },
-  { k: 'Programmes', v: 'Docker Captain, Grafana Champion' },
+  { k: 'Programmes', v: 'Docker Captain' },
   { k: 'Website', v: 'rushabhshah.dev' },
   { k: 'Email', v: person.email },
 ];
@@ -133,7 +133,7 @@ export default function SpeakerKitPage() {
             <p className="rs-kicker m-0">Speaker kit &middot; for organisers</p>
             <h1 id="kit-title" className="kit-hero__name">Rushabh Shah</h1>
             <p className="kit-hero__lede">
-              Open source educator, Docker Captain and Grafana Champion. I speak about Kubernetes, observability and
+              Developer Advocate at OpenObserve and Docker Captain. I speak about Kubernetes, observability and
               getting started in open source. Everything below is approved: copy and download without asking.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
