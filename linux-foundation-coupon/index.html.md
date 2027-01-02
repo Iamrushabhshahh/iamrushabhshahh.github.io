@@ -14,7 +14,7 @@ The short version: put `RUSHABH30` in the coupon field at checkout on [training.
 
 ## Where this code comes from
 
-I'm [Rushabh Shah](https://rushabhshah.dev/), a DevOps engineer in Ahmedabad, a Docker Captain, and a Grafana Champion. I met the Linux Foundation Education team in person at KubeCon + CloudNativeCon India, and that conversation eventually turned into an official affiliate partnership. `RUSHABH30` is the customized partner code they set up for my community.
+I'm [Rushabh Shah](https://rushabhshah.dev/), a Developer Advocate in Ahmedabad and a Docker Captain. I met the Linux Foundation Education team in person at KubeCon + CloudNativeCon India, and that conversation eventually turned into an official affiliate partnership. `RUSHABH30` is the customized partner code they set up for my community.
 
 A lot of what I do outside work is helping students and early-career engineers get into cloud-native: running the Grafana & Friends Ahmedabad meetup, workshops, that kind of thing. Certification pricing comes up constantly, because in India especially, a $445 exam is a serious decision. That's why I pushed for this partnership: the code is honored directly by the Linux Foundation (not a recycled coupon from an aggregator site that died two Black Fridays ago), and it has no expiry date. If you found this page in six months, it still works.
 
@@ -152,7 +152,7 @@ The Linux Foundation Certified System Administrator lists at $445, about $311 wi
 
 ### PCA (Prometheus) discount code
 
-The Prometheus Certified Associate is about $250 list, roughly $175 with `RUSHABH30`. Observability is my home turf as a Grafana Champion, and this is the exam I bring up most at Grafana & Friends meetups: short, focused, and it forces you to actually understand PromQL. [Full PCA discount guide, prep tips & FAQ →](https://rushabhshah.dev/linux-foundation-coupon/pca/)
+The Prometheus Certified Associate is about $250 list, roughly $175 with `RUSHABH30`. Observability is my home turf, and this is the exam I bring up most at Grafana & Friends meetups: short, focused, and it forces you to actually understand PromQL. [Full PCA discount guide, prep tips & FAQ →](https://rushabhshah.dev/linux-foundation-coupon/pca/)
 
 ### OTCA (OpenTelemetry) discount code
 

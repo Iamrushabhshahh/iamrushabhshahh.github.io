@@ -592,7 +592,7 @@ $ see you in the next post
 
 # Rushabh Shah · Blog
 
-> Articles on DevOps, Kubernetes, Docker, and observability, by Rushabh Shah, Docker Captain and Grafana Champion.
+> Articles on DevOps, Kubernetes, Docker, and observability, by Rushabh Shah, Developer Advocate and Docker Captain.
 
 - [A hostname that never existed took Redis and Postgres down with it](https://rushabhshah.dev/blog/dns-storm-eai-again/) (2026-09-29): A logging misconfiguration pointed two dozen services at a DNS name that never existed, retried 46 times a second, and starved DNS for two other services.
 - [India's first heritage city, Gujarat's first KCD](https://rushabhshah.dev/blog/kcd-gujarat-2026-ahmedabad-guide/) (2026-09-01): Gujarat's first KCD is in Ahmedabad on 19 September. The city from a local: where to eat, the 600-year-old pols, and what nobody warns you about.
@@ -1695,7 +1695,7 @@ Take the sale. The codes never stack with official sales, so always use the sing
 
 **Why should I trust this over a coupon aggregator?**
 
-You don't have to take my word for it. I'm a named person with a checkable track record (Docker Captain, Grafana Champion, a public GitHub history), every price here is checkable against the official catalog, and I tell you when a sale beats my own code rather than hiding it.
+You don't have to take my word for it. I'm a named person with a checkable track record (Docker Captain, a public GitHub history), every price here is checkable against the official catalog, and I tell you when a sale beats my own code rather than hiding it.
 
 Affiliate disclosure
 
@@ -1711,9 +1711,9 @@ Both codes are partner codes and I earn a commission when someone uses one, at n
 
 Docker, Inc · Selected 2026
 
-· DevOps Engineer @ Orocorp Technologies Private Limited · Ahmedabad, India
+· Developer Advocate @ OpenObserve · Ahmedabad, India
 
-I'm a [Docker Captain](https://www.docker.com/contributors/rushabh-shah/), selected in 2026 into Docker's global program for community leaders and technical experts in the container ecosystem. I'm a DevOps Engineer based in Ahmedabad, India, currently building cloud-native infrastructure on Kubernetes at [Orocorp Technologies Private Limited](https://rushabhshah.dev/#experience).
+I'm a [Docker Captain](https://www.docker.com/contributors/rushabh-shah/), selected in 2026 into Docker's global program for community leaders and technical experts in the container ecosystem. I'm a Developer Advocate based in Ahmedabad, India, currently helping developers with observability at [OpenObserve](https://rushabhshah.dev/#experience).
 
 ## What is a Docker Captain?
 
@@ -1729,7 +1729,7 @@ Docker's own program criteria are technical expertise in containers and Kubernet
 
 ## Verify this
 
-My individual listing is on Docker's own site: [docker.com/contributors/rushabh-shah](https://www.docker.com/contributors/rushabh-shah/). I'm also a [Grafana Champion](https://rushabhshah.dev/#honors), selected the same year.
+My individual listing is on Docker's own site: [docker.com/contributors/rushabh-shah](https://www.docker.com/contributors/rushabh-shah/). I was also selected as a [Grafana Champion](https://rushabhshah.dev/#honors) the same year.
 
 ## More from me
 
@@ -2059,7 +2059,7 @@ The short version: put `RUSHABH_20` in the promo code field at checkout on [lear
 
 ## Where this code comes from
 
-I'm [Rushabh Shah](https://rushabhshah.dev/), a DevOps engineer in Ahmedabad, a Docker Captain, and a Grafana Champion. Cloud cost is not a side interest for me: I drove a 59% AWS spend reduction at Genuin, led a zero-downtime AWS to Oracle Cloud migration under a hard deadline, and cost optimization is part of my day job now. That work is why the FinOps Foundation set up `RUSHABH_20` as a partner code for my community.
+I'm [Rushabh Shah](https://rushabhshah.dev/), a Developer Advocate in Ahmedabad and a Docker Captain. Cloud cost is not a side interest for me: I drove a 59% AWS spend reduction at Genuin, led a zero-downtime AWS to Oracle Cloud migration under a hard deadline, and cost optimization was part of my last role too. That work is why the FinOps Foundation set up `RUSHABH_20` as a partner code for my community.
 
 The reason I care about the discount specifically is the same reason I pushed for the Linux Foundation one: a $500 certification is a serious decision on an Indian salary, and the people who would benefit most from FinOps training are usually the ones who cannot expense it. 20% is not life-changing, but it is real, and the code is honoured by the FinOps Foundation directly rather than being a recycled aggregator coupon that stopped working two quarters ago.
 
@@ -2521,7 +2521,8 @@ Experience
 
 Five teams in three years: product startups, a learning platform, and enterprise classrooms. [Download the r&eacute;sum&eacute;](https://rushabhshah.dev/assets/rushabh-shah-resume.pdf).
 
-- Jun 2025 to Present DevOps Engineer *at Orocorp Technologies Private Limited* Orocorp runs a gold-loan platform with Federal Bank and other banks as lenders, alongside its sister NBFC, Tenmark Capital. I work where infrastructure meets fintech compliance: operating Kubernetes workloads with Helm and GitOps via Argo CD; CI/CD on GitHub Actions; IaC with Terraform; observability with Prometheus, Grafana, Loki, Tempo and OpenTelemetry; cloud cost optimization and security hardening across the platform.
+- Jan 2027 to Present Developer Advocate *at OpenObserve* I help developers understand their systems through OpenTelemetry and open source observability: talks, tutorials, demos and community work.
+- Jun 2025 to Dec 2026 DevOps Engineer *at Orocorp Technologies Private Limited* Orocorp runs a gold-loan platform with Federal Bank and other banks as lenders, alongside its sister NBFC, Tenmark Capital. I work where infrastructure meets fintech compliance: operating Kubernetes workloads with Helm and GitOps via Argo CD; CI/CD on GitHub Actions; IaC with Terraform; observability with Prometheus, Grafana, Loki, Tempo and OpenTelemetry; cloud cost optimization and security hardening across the platform.
 - Jun 2025 to Jul 2025 Corporate Trainer *at Koenig Solutions Pvt. Ltd.* Azure corporate trainer at an IT education provider. Delivered live virtual and classroom training on Azure role-based certifications (AZ-900, AZ-104, AZ-305, AZ-400) to working IT professionals and enterprise teams across regions.
 - Jan 2025 to May 2025 DevOps Engineer *at Genuin* Drove a 59% AWS cost reduction; built end-to-end CI/CD pipelines bringing release time to ~10 minutes; led a zero-downtime AWS to Oracle Cloud Infrastructure migration under a fixed deadline; implemented controls for ISO and SOC Type 1 readiness.
 - Jul 2024 to Dec 2024 Jr DevOps Engineer *at KodeKloud* Built hands-on Azure labs (AZ-900, AZ-104, AZ-204, AZ-400) and multi-cloud lab environments on AWS, Azure and GCP. Automated provisioning with Terraform, Ansible and Bash. Represented KodeKloud at KubeCon India 2024.
@@ -2542,7 +2543,7 @@ I talk about Kubernetes, observability and getting started in open source, at co
 
 ### At a meetup in Ahmedabad
 
-I co-organize Docker Ahmedabad and Grafana & Friends Ahmedabad. Come to the next one. If you want to give your first talk, I will help you with the slides.
+I co-organize Grafana & Friends Ahmedabad. Come to the next one. If you want to give your first talk, I will help you with the slides.
 
 [Upcoming meetups](https://rushabhshah.dev/speaking/#upcoming)
 
@@ -2600,7 +2601,7 @@ A logging misconfiguration pointed two dozen services at a DNS name that never e
 
 [All posts](https://rushabhshah.dev/blog/)[Today I learned](https://rushabhshah.dev/til/)
 
-I&rsquo;m a **DevOps engineer at Orocorp Technologies Private Limited** in Ahmedabad. I answer every message, and I&rsquo;m happiest when someone learns something because of a talk, a post or a pull request I made.
+I&rsquo;m a **Developer Advocate at OpenObserve**, based in Ahmedabad. I answer every message, and I&rsquo;m happiest when someone learns something because of a talk, a post or a pull request I made.
 
 Contact
 ## Say hi.
@@ -2628,7 +2629,7 @@ What is this about?
 
 # Rushabh Shah
 
-Open source educator · Docker Captain · Grafana Champion
+Developer Advocate at OpenObserve · Docker Captain
 
 Ahmedabad, India · IST (UTC+5:30)
 
@@ -2643,7 +2644,7 @@ Ahmedabad, India · IST (UTC+5:30)
 [LinkedIn](https://www.linkedin.com/in/iamrushabhshahh/)[GitHub](https://github.com/iamrushabhshahh)[X](https://x.com/iamrushabhshahh)[Instagram](https://www.instagram.com/iamrushabhshahh/)[dev.to](https://dev.to/iamrushabhshahh)[Hashnode](https://iamrushabhshahh.hashnode.dev/)
 
 ## Community
-[Docker Captain Profile on docker.com](https://www.docker.com/contributors/rushabh-shah/)[Grafana Champion Listed on grafana.com](https://grafana.com/community/champions-full-list/?pg=community-champions&plcmt=pill-banner#:~:text=Rushabh%20Shah,LinkedIn)[Grafana & Friends Ahmedabad The meetup I co-organize](https://www.meetup.com/grafana-and-friends-ahmedabad-happy-hour/)[Docker Ahmedabad Chapter team](https://www.meetup.com/docker-ahmedabad/)[Sessionize Speaker profile](https://sessionize.com/iamrushabhshahh/)[Credly Verified certifications](https://www.credly.com/users/iamrushabhshahh)
+[Docker Captain Profile on docker.com](https://www.docker.com/contributors/rushabh-shah/)[Grafana Champion Listed on grafana.com](https://grafana.com/community/champions-full-list/?pg=community-champions&plcmt=pill-banner#:~:text=Rushabh%20Shah,LinkedIn)[Grafana & Friends Ahmedabad The meetup I co-organize](https://www.meetup.com/grafana-and-friends-ahmedabad-happy-hour/)[Sessionize Speaker profile](https://sessionize.com/iamrushabhshahh/)[Credly Verified certifications](https://www.credly.com/users/iamrushabhshahh)
 
 ## Certification codes
 [RUSHABH30 30% off Linux Foundation exams and courses](https://rushabhshah.dev/linux-foundation-coupon/)[RUSHABH_20 20% off FinOps Foundation certifications](https://rushabhshah.dev/finops-coupon/)
@@ -4182,7 +4183,7 @@ The short version: put `RUSHABH30` in the coupon field at checkout on [training.
 
 ## Where this code comes from
 
-I'm [Rushabh Shah](https://rushabhshah.dev/), a DevOps engineer in Ahmedabad, a Docker Captain, and a Grafana Champion. I met the Linux Foundation Education team in person at KubeCon + CloudNativeCon India, and that conversation eventually turned into an official affiliate partnership. `RUSHABH30` is the customized partner code they set up for my community.
+I'm [Rushabh Shah](https://rushabhshah.dev/), a Developer Advocate in Ahmedabad and a Docker Captain. I met the Linux Foundation Education team in person at KubeCon + CloudNativeCon India, and that conversation eventually turned into an official affiliate partnership. `RUSHABH30` is the customized partner code they set up for my community.
 
 A lot of what I do outside work is helping students and early-career engineers get into cloud-native: running the Grafana & Friends Ahmedabad meetup, workshops, that kind of thing. Certification pricing comes up constantly, because in India especially, a $445 exam is a serious decision. That's why I pushed for this partnership: the code is honored directly by the Linux Foundation (not a recycled coupon from an aggregator site that died two Black Fridays ago), and it has no expiry date. If you found this page in six months, it still works.
 
@@ -4320,7 +4321,7 @@ The Linux Foundation Certified System Administrator lists at $445, about $311 wi
 
 ### PCA (Prometheus) discount code
 
-The Prometheus Certified Associate is about $250 list, roughly $175 with `RUSHABH30`. Observability is my home turf as a Grafana Champion, and this is the exam I bring up most at Grafana & Friends meetups: short, focused, and it forces you to actually understand PromQL. [Full PCA discount guide, prep tips & FAQ →](https://rushabhshah.dev/linux-foundation-coupon/pca/)
+The Prometheus Certified Associate is about $250 list, roughly $175 with `RUSHABH30`. Observability is my home turf, and this is the exam I bring up most at Grafana & Friends meetups: short, focused, and it forces you to actually understand PromQL. [Full PCA discount guide, prep tips & FAQ →](https://rushabhshah.dev/linux-foundation-coupon/pca/)
 
 ### OTCA (OpenTelemetry) discount code
 

@@ -12,7 +12,7 @@ The short version: put `RUSHABH_20` in the promo code field at checkout on [lear
 
 ## Where this code comes from
 
-I'm [Rushabh Shah](https://rushabhshah.dev/), a DevOps engineer in Ahmedabad, a Docker Captain, and a Grafana Champion. Cloud cost is not a side interest for me: I drove a 59% AWS spend reduction at Genuin, led a zero-downtime AWS to Oracle Cloud migration under a hard deadline, and cost optimization is part of my day job now. That work is why the FinOps Foundation set up `RUSHABH_20` as a partner code for my community.
+I'm [Rushabh Shah](https://rushabhshah.dev/), a Developer Advocate in Ahmedabad and a Docker Captain. Cloud cost is not a side interest for me: I drove a 59% AWS spend reduction at Genuin, led a zero-downtime AWS to Oracle Cloud migration under a hard deadline, and cost optimization was part of my last role too. That work is why the FinOps Foundation set up `RUSHABH_20` as a partner code for my community.
 
 The reason I care about the discount specifically is the same reason I pushed for the Linux Foundation one: a $500 certification is a serious decision on an Indian salary, and the people who would benefit most from FinOps training are usually the ones who cannot expense it. 20% is not life-changing, but it is real, and the code is honoured by the FinOps Foundation directly rather than being a recycled aggregator coupon that stopped working two quarters ago.
 

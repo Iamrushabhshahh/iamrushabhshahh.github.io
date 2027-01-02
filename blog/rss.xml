@@ -3,7 +3,7 @@
   <channel>
     <title>Rushabh Shah · Blog</title>
     <link>https://rushabhshah.dev/blog/</link>
-    <description>Articles on DevOps, Kubernetes, Docker, and observability, by Rushabh Shah, Docker Captain and Grafana Champion.</description>
+    <description>Articles on DevOps, Kubernetes, Docker, and observability, by Rushabh Shah, Developer Advocate and Docker Captain.</description>
     <language>en</language>
     <lastBuildDate>Tue, 29 Sep 2026 18:35:00 GMT</lastBuildDate>
     <atom:link href="https://rushabhshah.dev/blog/rss.xml" rel="self" type="application/rss+xml"/>

@@ -151,7 +151,8 @@ Experience
 
 Five teams in three years: product startups, a learning platform, and enterprise classrooms. [Download the r&eacute;sum&eacute;](https://rushabhshah.dev/assets/rushabh-shah-resume.pdf).
 
-- Jun 2025 to Present DevOps Engineer *at Orocorp Technologies Private Limited* Orocorp runs a gold-loan platform with Federal Bank and other banks as lenders, alongside its sister NBFC, Tenmark Capital. I work where infrastructure meets fintech compliance: operating Kubernetes workloads with Helm and GitOps via Argo CD; CI/CD on GitHub Actions; IaC with Terraform; observability with Prometheus, Grafana, Loki, Tempo and OpenTelemetry; cloud cost optimization and security hardening across the platform.
+- Jan 2027 to Present Developer Advocate *at OpenObserve* I help developers understand their systems through OpenTelemetry and open source observability: talks, tutorials, demos and community work.
+- Jun 2025 to Dec 2026 DevOps Engineer *at Orocorp Technologies Private Limited* Orocorp runs a gold-loan platform with Federal Bank and other banks as lenders, alongside its sister NBFC, Tenmark Capital. I work where infrastructure meets fintech compliance: operating Kubernetes workloads with Helm and GitOps via Argo CD; CI/CD on GitHub Actions; IaC with Terraform; observability with Prometheus, Grafana, Loki, Tempo and OpenTelemetry; cloud cost optimization and security hardening across the platform.
 - Jun 2025 to Jul 2025 Corporate Trainer *at Koenig Solutions Pvt. Ltd.* Azure corporate trainer at an IT education provider. Delivered live virtual and classroom training on Azure role-based certifications (AZ-900, AZ-104, AZ-305, AZ-400) to working IT professionals and enterprise teams across regions.
 - Jan 2025 to May 2025 DevOps Engineer *at Genuin* Drove a 59% AWS cost reduction; built end-to-end CI/CD pipelines bringing release time to ~10 minutes; led a zero-downtime AWS to Oracle Cloud Infrastructure migration under a fixed deadline; implemented controls for ISO and SOC Type 1 readiness.
 - Jul 2024 to Dec 2024 Jr DevOps Engineer *at KodeKloud* Built hands-on Azure labs (AZ-900, AZ-104, AZ-204, AZ-400) and multi-cloud lab environments on AWS, Azure and GCP. Automated provisioning with Terraform, Ansible and Bash. Represented KodeKloud at KubeCon India 2024.
@@ -172,7 +173,7 @@ I talk about Kubernetes, observability and getting started in open source, at co
 
 ### At a meetup in Ahmedabad
 
-I co-organize Docker Ahmedabad and Grafana & Friends Ahmedabad. Come to the next one. If you want to give your first talk, I will help you with the slides.
+I co-organize Grafana & Friends Ahmedabad. Come to the next one. If you want to give your first talk, I will help you with the slides.
 
 [Upcoming meetups](https://rushabhshah.dev/speaking/#upcoming)
 
@@ -230,7 +231,7 @@ A logging misconfiguration pointed two dozen services at a DNS name that never e
 
 [All posts](https://rushabhshah.dev/blog/)[Today I learned](https://rushabhshah.dev/til/)
 
-I&rsquo;m a **DevOps engineer at Orocorp Technologies Private Limited** in Ahmedabad. I answer every message, and I&rsquo;m happiest when someone learns something because of a talk, a post or a pull request I made.
+I&rsquo;m a **Developer Advocate at OpenObserve**, based in Ahmedabad. I answer every message, and I&rsquo;m happiest when someone learns something because of a talk, a post or a pull request I made.
 
 Contact
 ## Say hi.

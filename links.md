@@ -1,6 +1,6 @@
 # Rushabh Shah
 
-Open source educator · Docker Captain · Grafana Champion
+Developer Advocate at OpenObserve · Docker Captain
 
 Ahmedabad, India · IST (UTC+5:30)
 
@@ -15,7 +15,7 @@ Ahmedabad, India · IST (UTC+5:30)
 [LinkedIn](https://www.linkedin.com/in/iamrushabhshahh/)[GitHub](https://github.com/iamrushabhshahh)[X](https://x.com/iamrushabhshahh)[Instagram](https://www.instagram.com/iamrushabhshahh/)[dev.to](https://dev.to/iamrushabhshahh)[Hashnode](https://iamrushabhshahh.hashnode.dev/)
 
 ## Community
-[Docker Captain Profile on docker.com](https://www.docker.com/contributors/rushabh-shah/)[Grafana Champion Listed on grafana.com](https://grafana.com/community/champions-full-list/?pg=community-champions&plcmt=pill-banner#:~:text=Rushabh%20Shah,LinkedIn)[Grafana & Friends Ahmedabad The meetup I co-organize](https://www.meetup.com/grafana-and-friends-ahmedabad-happy-hour/)[Docker Ahmedabad Chapter team](https://www.meetup.com/docker-ahmedabad/)[Sessionize Speaker profile](https://sessionize.com/iamrushabhshahh/)[Credly Verified certifications](https://www.credly.com/users/iamrushabhshahh)
+[Docker Captain Profile on docker.com](https://www.docker.com/contributors/rushabh-shah/)[Grafana Champion Listed on grafana.com](https://grafana.com/community/champions-full-list/?pg=community-champions&plcmt=pill-banner#:~:text=Rushabh%20Shah,LinkedIn)[Grafana & Friends Ahmedabad The meetup I co-organize](https://www.meetup.com/grafana-and-friends-ahmedabad-happy-hour/)[Sessionize Speaker profile](https://sessionize.com/iamrushabhshahh/)[Credly Verified certifications](https://www.credly.com/users/iamrushabhshahh)
 
 ## Certification codes
 [RUSHABH30 30% off Linux Foundation exams and courses](https://rushabhshah.dev/linux-foundation-coupon/)[RUSHABH_20 20% off FinOps Foundation certifications](https://rushabhshah.dev/finops-coupon/)

@@ -4,9 +4,9 @@
 
 Docker, Inc · Selected 2026
 
-· DevOps Engineer @ Orocorp Technologies Private Limited · Ahmedabad, India
+· Developer Advocate @ OpenObserve · Ahmedabad, India
 
-I'm a [Docker Captain](https://www.docker.com/contributors/rushabh-shah/), selected in 2026 into Docker's global program for community leaders and technical experts in the container ecosystem. I'm a DevOps Engineer based in Ahmedabad, India, currently building cloud-native infrastructure on Kubernetes at [Orocorp Technologies Private Limited](https://rushabhshah.dev/#experience).
+I'm a [Docker Captain](https://www.docker.com/contributors/rushabh-shah/), selected in 2026 into Docker's global program for community leaders and technical experts in the container ecosystem. I'm a Developer Advocate based in Ahmedabad, India, currently helping developers with observability at [OpenObserve](https://rushabhshah.dev/#experience).
 
 ## What is a Docker Captain?
 
@@ -22,7 +22,7 @@ Docker's own program criteria are technical expertise in containers and Kubernet
 
 ## Verify this
 
-My individual listing is on Docker's own site: [docker.com/contributors/rushabh-shah](https://www.docker.com/contributors/rushabh-shah/). I'm also a [Grafana Champion](https://rushabhshah.dev/#honors), selected the same year.
+My individual listing is on Docker's own site: [docker.com/contributors/rushabh-shah](https://www.docker.com/contributors/rushabh-shah/). I was also selected as a [Grafana Champion](https://rushabhshah.dev/#honors) the same year.
 
 ## More from me
 

@@ -1,6 +1,6 @@
 # Rushabh Shah · Blog
 
-> Articles on DevOps, Kubernetes, Docker, and observability, by Rushabh Shah, Docker Captain and Grafana Champion.
+> Articles on DevOps, Kubernetes, Docker, and observability, by Rushabh Shah, Developer Advocate and Docker Captain.
 
 - [A hostname that never existed took Redis and Postgres down with it](https://rushabhshah.dev/blog/dns-storm-eai-again/) (2026-09-29): A logging misconfiguration pointed two dozen services at a DNS name that never existed, retried 46 times a second, and starved DNS for two other services.
 - [India's first heritage city, Gujarat's first KCD](https://rushabhshah.dev/blog/kcd-gujarat-2026-ahmedabad-guide/) (2026-09-01): Gujarat's first KCD is in Ahmedabad on 19 September. The city from a local: where to eat, the 600-year-old pols, and what nobody warns you about.
