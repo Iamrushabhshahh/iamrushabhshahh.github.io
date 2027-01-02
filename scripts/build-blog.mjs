@@ -2185,6 +2185,7 @@ const sitemapUrls = [
   { loc: `${SITE}/docker-captain/`, priority: '0.7', changefreq: 'monthly', lastmod: gitLastMod('docker-captain/index.html') },
   // /links/ is noindexed (a link-in-bio page, not search content) and left
   // out of the sitemap to match.
+  { loc: `${SITE}/book/`, priority: '0.6', changefreq: 'monthly', lastmod: gitLastMod('book/index.html') },
   { loc: `${SITE}/privacy/`, priority: '0.2', changefreq: 'yearly', lastmod: gitLastMod('privacy/index.html') },
   ...NEXT_SITEMAP,
   ...all.map(p => ({ loc: `${SITE}/blog/${p.slug}/`, priority: '0.8', lastmod: isoDate(p.updated).slice(0, 10) })),
@@ -2619,7 +2620,7 @@ const cssMin = fs.readFileSync(path.join(ROOT, 'style.css'), 'utf8')
   .replace(/: /g, ':')                // trim after colons (safe: descendant-combinator spaces sit before the colon)
   .trim();
 
-for (const page of ['index.html', 'linux-foundation-coupon/index.html', 'privacy/index.html', 'links/index.html', 'docker-captain/index.html']) {
+for (const page of ['index.html', 'linux-foundation-coupon/index.html', 'privacy/index.html', 'links/index.html', 'docker-captain/index.html', 'book/index.html']) {
   const p = path.join(ROOT, page);
   if (!fs.existsSync(p)) continue;
   const html = fs.readFileSync(p, 'utf8');
@@ -4025,7 +4026,7 @@ homeHtml = swapMarker(homeHtml, 'Talks injected here', renderHomeTalks());
    https://llmstxt.org proposes a clean markdown version of every page at the
    same URL with .md appended (index.html.md for extensionless URLs). */
 
-for (const page of ['index.html', 'linux-foundation-coupon/index.html', 'privacy/index.html', 'links/index.html', 'docker-captain/index.html']) {
+for (const page of ['index.html', 'linux-foundation-coupon/index.html', 'privacy/index.html', 'links/index.html', 'docker-captain/index.html', 'book/index.html']) {
   const p = path.join(ROOT, page);
   if (!fs.existsSync(p)) continue;
   const html = fs.readFileSync(p, 'utf8');
