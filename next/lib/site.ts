@@ -21,13 +21,13 @@ export const defaultOgImage = {
   url: `${SITE_URL}/assets/og-image.jpg`,
   width: 1200,
   height: 630,
-  alt: 'Rushabh Shah — DevOps Engineer, Docker Captain, Grafana Champion',
+  alt: 'Rushabh Shah — Developer Advocate, Docker Captain',
 };
 
 export const person = {
   name: 'Rushabh Shah',
-  jobTitle: 'DevOps Engineer',
-  employer: 'Orocorp Technologies Private Limited',
+  jobTitle: 'Developer Advocate',
+  employer: 'OpenObserve',
   location: { city: 'Ahmedabad', region: 'Gujarat', country: 'IN' },
   email: 'hello@rushabhshah.dev',
   image: `${SITE_URL}/assets/rushabh-shah.webp`,
@@ -52,15 +52,15 @@ export const person = {
  * contract an organiser is relying on.
  */
 export const bios = {
-  50: `Rushabh Shah is a DevOps engineer at Orocorp Technologies Private Limited in Ahmedabad, India, and a Docker Captain and Grafana Champion selected in 2026. He runs Kubernetes in production, builds observability on the Grafana LGTM stack and OpenTelemetry, and organizes Grafana & Friends Ahmedabad, a community meetup for engineers working on observability.`,
+  50: `Rushabh Shah is a Developer Advocate at OpenObserve and a Docker Captain, based in Ahmedabad, India. He helps developers understand their systems through observability, speaks at conferences including PromCon EU and FluxCon, and helps run cloud native meetups in Gujarat. He previously ran production Kubernetes and translated ebpf.io into Hindi.`,
 
-  100: `Rushabh Shah is a DevOps engineer at Orocorp Technologies Private Limited in Ahmedabad, India. He is a Docker Captain and a Grafana Champion, both selected in 2026, in the community programmes run by Docker and Grafana Labs. His day job is Kubernetes in production: Helm and Argo CD for delivery, Terraform for infrastructure, and the Grafana LGTM stack with OpenTelemetry for observability. He has cut cloud spend by 59 percent and led a zero downtime cloud migration. He organizes Grafana & Friends Ahmedabad, translated ebpf.io into Hindi, and has Hindi translations of the Kubernetes docs in review.`,
+  100: `Rushabh Shah is a Developer Advocate at OpenObserve and a Docker Captain, based in Ahmedabad, India. He helps developers understand their systems through observability, with talks, tutorials and demos they can run themselves. Before moving into developer relations he was a DevOps engineer running production Kubernetes, with Argo CD for delivery, Terraform for infrastructure, and Prometheus, Grafana and OpenTelemetry for observability. He cut cloud spend by 59 percent in one role and led a zero downtime cloud migration. He has spoken at PromCon EU, FluxCon and Open Source Summit Japan, translated ebpf.io into Hindi, and helps run cloud native meetups in Gujarat.`,
 
-  250: `Rushabh Shah is a DevOps engineer at Orocorp Technologies Private Limited in Ahmedabad, India, where he runs Kubernetes workloads for a lending business: Helm charts and GitOps delivery through Argo CD, infrastructure as code in Terraform, CI/CD on GitHub Actions, and observability built on Prometheus, Grafana, Loki, Tempo and OpenTelemetry.
+  250: `Rushabh Shah is a Developer Advocate at OpenObserve, based in Ahmedabad, India. He helps developers understand their systems through OpenTelemetry and open source observability, with talks, tutorials and demos they can run themselves.
 
-He is a Docker Captain and a Grafana Champion, both selected in 2026, in the community programmes run by Docker and Grafana Labs. He organizes Grafana & Friends Ahmedabad, a community meetup focused on observability and the LGTM stack, and he represented KodeKloud at the inaugural KubeCon India in Delhi in 2024.
+He is a Docker Captain, selected in 2026 into Docker's community programme. He has spoken at PromCon EU, FluxCon North America, Open Source Summit Japan and Open Compliance Summit, and he helps run cloud native meetups in Gujarat.
 
-Before Orocorp he cut AWS spend by 59 percent, built delivery pipelines that brought release time to about ten minutes, and led a zero downtime migration from AWS to Oracle Cloud Infrastructure against a fixed deadline. Earlier he built hands on cloud labs at KodeKloud and delivered Azure certification training to enterprise teams at Koenig Solutions.
+Before moving into developer relations he was a DevOps engineer running production Kubernetes at a fintech. Earlier he cut AWS spend by 59 percent, built delivery pipelines that brought release time to about ten minutes, and led a zero downtime migration from AWS to Oracle Cloud Infrastructure against a fixed deadline. Earlier he built hands on cloud labs at KodeKloud and delivered Azure certification training to enterprise teams at Koenig Solutions.
 
 A large part of his open source work is localization. He contributed the Hindi localization of ebpf.io, translated the Kusion README into Hindi, and has an ongoing series of Hindi localization pull requests against the Kubernetes documentation. The reasoning is simple: most cloud native documentation assumes fluent English, which quietly excludes a large share of the engineers who most need it.
 
