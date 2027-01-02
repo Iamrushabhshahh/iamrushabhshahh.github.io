@@ -9,7 +9,7 @@ import { ProfilePageSchema } from '@/components/SEO/StructuredData';
 
 const TITLE = 'About Rushabh Shah';
 const DESCRIPTION =
-  'Rushabh Shah: DevOps engineer, Docker Captain and Grafana Champion. Recognition, community roles, open source work and certs, each linked so you can check it.';
+  'Rushabh Shah: Developer Advocate at OpenObserve and Docker Captain. Recognition, community roles, open source work and certs, each linked so you can check it.';
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -35,7 +35,8 @@ const month = (iso: string) =>
 
 /** Mirrors the EXPERIENCE array in ../scripts/build-blog.mjs. Keep both in step. */
 const TIMELINE = [
-  { role: 'DevOps Engineer', org: 'Orocorp Technologies Private Limited', period: 'Jun 2025 to Present', current: true },
+  { role: 'Developer Advocate', org: 'OpenObserve', period: 'Jan 2027 to Present', current: true },
+  { role: 'DevOps Engineer', org: 'Orocorp Technologies Private Limited', period: 'Jun 2025 to Dec 2026' },
   { role: 'Corporate Trainer', org: 'Koenig Solutions Pvt. Ltd.', period: 'Jun 2025 to Jul 2025' },
   { role: 'DevOps Engineer', org: 'Genuin', period: 'Jan 2025 to May 2025' },
   { role: 'Jr DevOps Engineer', org: 'KodeKloud', period: 'Jul 2024 to Dec 2024' },
