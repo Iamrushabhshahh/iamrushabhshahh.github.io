@@ -1611,6 +1611,23 @@ $ get [PCA for ~$175 →](/linux-foundation-coupon/pca/) or [OTCA for ~$175 →]
 
 ---
 
+<!-- https://rushabhshah.dev/book/ -->
+
+# Book a call with me
+
+I'm Rushabh, a Developer Advocate at OpenObserve and a Docker Captain. Calls are free and on Google Meet.
+
+Ahmedabad, India · times show in your time zone
+
+[20 minutes Ask me something Kubernetes, Docker, observability, open source or your first talk.](https://cal.com/iamrushabhshahh/20min)
+[30 minutes Plan something with me A conference, meetup, podcast or open source project.](https://cal.com/iamrushabhshahh/30min)
+
+Calendar not loading? [Open it on Cal.com](https://cal.com/iamrushabhshahh)
+
+[rushabhshah.dev](https://rushabhshah.dev/) · [Privacy](https://rushabhshah.dev/privacy/)
+
+---
+
 <!-- https://rushabhshah.dev/coupons/ -->
 
 # Certification Discount Codes: RUSHABH30 and RUSHABH_20
@@ -2533,7 +2550,7 @@ I co-organize Docker Ahmedabad and Grafana & Friends Ahmedabad. Come to the next
 
 Preparing for the CKA, stuck on your first open source pull request, or thinking of starting a meetup in your city? Pick a time. No pitch, no fee.
 
-[Pick a time](https://calendar.app.google/fFL7eubAdig7KZJo9)
+[Pick a time](https://rushabhshah.dev/book/)
 
 ### Courses
 
@@ -2601,7 +2618,7 @@ What happens next
 
 - I read it myself. No assistant, no auto-reply.
 - I reply within 48 hours.
-- If a call helps, we pick a time that suits us both. Or [pick one now](https://calendar.app.google/fFL7eubAdig7KZJo9).
+- If a call helps, we pick a time that suits us both. Or [pick one now](https://rushabhshah.dev/book/).
 
 What is this about?
 
@@ -2616,7 +2633,7 @@ Open source educator · Docker Captain · Grafana Champion
 Ahmedabad, India · IST (UTC+5:30)
 
 [Invite me to speak Conferences, meetups, colleges, internal tech talks](https://rushabhshah.dev/speaking/)
-[Book a 20 minute chat Free, on Google Meet](https://calendar.app.google/fFL7eubAdig7KZJo9)
+[Book a 20 minute chat Free, on Google Meet](https://rushabhshah.dev/book/)
 [Speaker kit Bios, photos, AV needs](https://rushabhshah.dev/speaker-kit/)[Say hi I reply within 48 hours](https://rushabhshah.dev/#contact)
 
 ## Read and watch

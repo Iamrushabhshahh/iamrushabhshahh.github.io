@@ -180,7 +180,7 @@ I co-organize Docker Ahmedabad and Grafana & Friends Ahmedabad. Come to the next
 
 Preparing for the CKA, stuck on your first open source pull request, or thinking of starting a meetup in your city? Pick a time. No pitch, no fee.
 
-[Pick a time](https://calendar.app.google/fFL7eubAdig7KZJo9)
+[Pick a time](https://rushabhshah.dev/book/)
 
 ### Courses
 
@@ -248,6 +248,6 @@ What happens next
 
 - I read it myself. No assistant, no auto-reply.
 - I reply within 48 hours.
-- If a call helps, we pick a time that suits us both. Or [pick one now](https://calendar.app.google/fFL7eubAdig7KZJo9).
+- If a call helps, we pick a time that suits us both. Or [pick one now](https://rushabhshah.dev/book/).
 
 What is this about?
